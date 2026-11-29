@@ -3,7 +3,7 @@
 Generado automáticamente por `fuentes_vl/comparar_fuentes.py` (GitHub Actions, 09:15 y 22:40 aprox.).
 Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del dato. Retraso = días hábiles que una fuente va por detrás de la más al día para ese mismo fondo o índice.
 
-## Última captura: 2026-11-28 17:09
+## Última captura: 2026-11-29 02:35
 
 | Tipo | Instrumento | Fuente | Precio | Fecha del dato | Desfase (háb.) | Retraso vs mejor | Estado |
 |---|---|---|---|---|---|---|---|
@@ -46,19 +46,19 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 
 ## Avisos
 
-- horos-value-internacional: gestora lleva 15 capturas seguidas sin dato (fuente caída o formato cambiado).
-- numantia: gestora lleva 15 capturas seguidas sin dato (fuente caída o formato cambiado).
-- pictet-china: Renta 4 lleva 15 capturas seguidas sin dato (fuente caída o formato cambiado).
+- horos-value-internacional: gestora lleva 16 capturas seguidas sin dato (fuente caída o formato cambiado).
+- numantia: gestora lleva 16 capturas seguidas sin dato (fuente caída o formato cambiado).
+- pictet-china: Renta 4 lleva 16 capturas seguidas sin dato (fuente caída o formato cambiado).
 
 ## Últimos 14 días, por fuente
 
 | Tipo | Fuente | Capturas | Con dato | Desfase medio (háb.) | Retraso medio vs mejor | Veces la más al día |
 |---|---|---|---|---|---|---|
-| fondo | FT | 272 | 100% | 1.5 | 0.0 | 272 |
-| fondo | Renta 4 | 34 | 56% | 2.0 | 0.6 | 7 |
-| fondo | Yahoo | 272 | 100% | 1.8 | 0.3 | 192 |
-| fondo | gestora | 102 | 71% | 1.8 | 0.2 | 56 |
-| fondo | quefondos | 238 | 100% | 2.3 | 0.8 | 72 |
-| indice | Yahoo | 238 | 100% | 0.3 | 0.0 | 238 |
-| plan | Yahoo | 34 | 100% | 2.0 | 0.1 | 29 |
-| plan | quefondos | 34 | 100% | 2.6 | 0.8 | 17 |
+| fondo | FT | 264 | 100% | 1.5 | 0.0 | 264 |
+| fondo | Renta 4 | 33 | 52% | 2.0 | 0.6 | 7 |
+| fondo | Yahoo | 264 | 100% | 1.8 | 0.3 | 184 |
+| fondo | gestora | 99 | 68% | 1.8 | 0.2 | 53 |
+| fondo | quefondos | 231 | 100% | 2.3 | 0.8 | 73 |
+| indice | Yahoo | 231 | 100% | 0.3 | 0.0 | 231 |
+| plan | Yahoo | 33 | 100% | 1.9 | 0.1 | 29 |
+| plan | quefondos | 33 | 100% | 2.6 | 0.8 | 16 |
