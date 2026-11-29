@@ -3,7 +3,7 @@
 Generado automáticamente por `fuentes_vl/comparar_fuentes.py` (GitHub Actions, 09:15 y 22:40 aprox.).
 Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del dato. Retraso = días hábiles que una fuente va por detrás de la más al día para ese mismo fondo o índice.
 
-## Última captura: 2026-11-29 04:50
+## Última captura: 2026-11-29 17:13
 
 | Tipo | Instrumento | Fuente | Precio | Fecha del dato | Desfase (háb.) | Retraso vs mejor | Estado |
 |---|---|---|---|---|---|---|---|
@@ -36,29 +36,29 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 | fondo | cobas-seleccion | gestora | 293.423 | 2026-11-26 | 1 | 0 | OK (gestora) |
 | plan | plan-myinvestor-indexado-global | Yahoo | 19.4519 | 2026-11-26 | 1 | 0 | OK |
 | plan | plan-myinvestor-indexado-global | quefondos | 19.4519 | 2026-11-26 | 1 | 0 | OK |
-| indice | msci-world-nr-usd | Yahoo | 15174.4 | 2026-11-28 | 0 | 0 | OK |
-| indice | msci-acwi-nr-eur | Yahoo | 511.34 | 2026-11-28 | 0 | 0 | OK |
-| indice | msci-em-nr-eur | Yahoo | 701.69 | 2026-11-28 | 0 | 0 | OK |
-| indice | msci-em-nr-eur-alt | Yahoo | 701.69 | 2026-11-28 | 0 | 0 | OK |
-| indice | msci-europe-nr-eur | Yahoo | 447.99 | 2026-11-28 | 0 | 0 | OK |
-| indice | msci-china-nr-eur | Yahoo | 456.39 | 2026-11-28 | 0 | 0 | OK |
-| indice | dj-global-technology | Yahoo | 4590.02 | 2026-11-27 | 0 | 0 | OK |
+| indice | msci-world-nr-usd | Yahoo | 15174.4 | 2026-11-29 | 0 | 0 | OK |
+| indice | msci-acwi-nr-eur | Yahoo | 511.34 | 2026-11-29 | 0 | 0 | OK |
+| indice | msci-em-nr-eur | Yahoo | 701.69 | 2026-11-29 | 0 | 0 | OK |
+| indice | msci-em-nr-eur-alt | Yahoo | 701.69 | 2026-11-29 | 0 | 0 | OK |
+| indice | msci-europe-nr-eur | Yahoo | 447.99 | 2026-11-29 | 0 | 0 | OK |
+| indice | msci-china-nr-eur | Yahoo | 456.39 | 2026-11-29 | 0 | 0 | OK |
+| indice | dj-global-technology | Yahoo | 4590.02 | 2026-11-29 | 0 | 0 | OK |
 
 ## Avisos
 
-- horos-value-internacional: gestora lleva 18 capturas seguidas sin dato (fuente caída o formato cambiado).
-- numantia: gestora lleva 18 capturas seguidas sin dato (fuente caída o formato cambiado).
-- pictet-china: Renta 4 lleva 18 capturas seguidas sin dato (fuente caída o formato cambiado).
+- horos-value-internacional: gestora lleva 19 capturas seguidas sin dato (fuente caída o formato cambiado).
+- numantia: gestora lleva 19 capturas seguidas sin dato (fuente caída o formato cambiado).
+- pictet-china: Renta 4 lleva 19 capturas seguidas sin dato (fuente caída o formato cambiado).
 
 ## Últimos 14 días, por fuente
 
 | Tipo | Fuente | Capturas | Con dato | Desfase medio (háb.) | Retraso medio vs mejor | Veces la más al día |
 |---|---|---|---|---|---|---|
-| fondo | FT | 280 | 100% | 1.5 | 0.0 | 280 |
-| fondo | Renta 4 | 35 | 49% | 2.0 | 0.6 | 7 |
-| fondo | Yahoo | 280 | 100% | 1.8 | 0.3 | 200 |
-| fondo | gestora | 105 | 66% | 1.8 | 0.2 | 55 |
-| fondo | quefondos | 245 | 100% | 2.3 | 0.7 | 85 |
-| indice | Yahoo | 245 | 100% | 0.3 | 0.0 | 245 |
-| plan | Yahoo | 35 | 100% | 1.9 | 0.1 | 31 |
-| plan | quefondos | 35 | 100% | 2.5 | 0.7 | 18 |
+| fondo | FT | 288 | 100% | 1.5 | 0.0 | 288 |
+| fondo | Renta 4 | 36 | 47% | 2.0 | 0.6 | 7 |
+| fondo | Yahoo | 288 | 100% | 1.8 | 0.3 | 208 |
+| fondo | gestora | 108 | 65% | 1.8 | 0.2 | 56 |
+| fondo | quefondos | 252 | 100% | 2.2 | 0.7 | 91 |
+| indice | Yahoo | 252 | 100% | 0.3 | 0.0 | 252 |
+| plan | Yahoo | 36 | 100% | 1.8 | 0.1 | 32 |
+| plan | quefondos | 36 | 100% | 2.4 | 0.7 | 19 |
