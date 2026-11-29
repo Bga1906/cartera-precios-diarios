@@ -1,8 +1,8 @@
 {
  "activos": {
   "bitcoin:btc": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-11-28",
+   "estado_precio": "ok",
+   "fecha_dato": "2026-11-29",
    "fuente_elegida": "yahoo",
    "lecturas": [
     {
@@ -14,16 +14,16 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-11-28",
+     "fecha_dato": "2026-11-29",
      "fuente": "yahoo",
      "moneda": "EUR",
-     "precio": 54985.49
+     "precio": 54161.32
     }
    ],
    "moneda": "EUR",
-   "motivo": "google_finance difiere 1.60 % con la misma fecha",
-   "precio": 54985.49,
-   "precios_json_eur": 54985.49,
+   "motivo": "primera fuente al dia",
+   "precio": 54161.32,
+   "precios_json_eur": 54161.32,
    "tipo": "cripto"
   },
   "mexem:AMZN": {
@@ -209,7 +209,7 @@
    "tipo": "accion"
   },
   "mexem:KRKNF": {
-   "estado_precio": "dudoso",
+   "estado_precio": "ok",
    "fecha_dato": "2026-11-27",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -225,13 +225,13 @@
      "fecha_dato": "2026-11-27",
      "fuente": "yahoo",
      "moneda": "USD",
-     "precio": 2.0
+     "precio": 1.99
     }
    ],
    "moneda": "USD",
-   "motivo": "google_finance difiere 0.50 % con la misma fecha",
-   "precio": 2.0,
-   "precios_json_eur": 1.8253171488546136,
+   "motivo": "primera fuente al dia",
+   "precio": 1.99,
+   "precios_json_eur": 1.8161905631103406,
    "tipo": "accion"
   },
   "mexem:META": {
@@ -745,12 +745,12 @@
   },
   "oro-fisico:joyeria": {
    "estado_precio": "ok",
-   "fecha_dato": "2026-11-28",
+   "fecha_dato": "2026-11-29",
    "fuente_elegida": "gold-api",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-11-28",
+     "fecha_dato": "2026-11-29",
      "fuente": "gold-api",
      "moneda": "USD",
      "precio": 3650.0
@@ -879,11 +879,11 @@
    "tipo": "etf"
   }
  },
- "fecha": "2026-11-28",
- "hasta": "2026-11-28T16:09:53Z",
+ "fecha": "2026-11-29",
+ "hasta": "2026-11-29T01:00:06Z",
  "resumen": {
-  "dudoso": 3,
-  "ok": 28
+  "dudoso": 1,
+  "ok": 30
  },
  "version": 1
 }
