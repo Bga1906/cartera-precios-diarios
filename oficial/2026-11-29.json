@@ -7,10 +7,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-11-28",
+     "fecha_dato": "2026-11-29",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 54104.72568
+     "precio": 54171.84588
     },
     {
      "estado": "ok",
@@ -880,7 +880,7 @@
   }
  },
  "fecha": "2026-11-29",
- "hasta": "2026-11-29T02:42:31Z",
+ "hasta": "2026-11-29T03:10:23Z",
  "resumen": {
   "dudoso": 1,
   "ok": 30
