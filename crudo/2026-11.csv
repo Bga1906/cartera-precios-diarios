@@ -5963,3 +5963,24 @@ captura_utc,origen,id,fuente,ticker,precio,moneda,fecha_dato,estado,detalle
 2026-11-30T04:20:00Z,github,benchmark:msci-europe-nr-eur,yahoo,^990500-EUR-NETR,447.989990234375,,2026-11-29,ok,
 2026-11-30T04:20:00Z,github,benchmark:msci-china-nr-eur,yahoo,^302400-EUR-NETR,456.3900146484375,,2026-11-29,ok,
 2026-11-30T04:20:00Z,github,benchmark:dj-global-technology,yahoo,^W1TEC,4590.02001953125,,2026-11-29,ok,
+2026-11-30T19:37:45Z,google,mexem:AMZN,google_finance,NASDAQ:AMZN,257.72,USD,2026-11-30,ok,"{""cierre_anterior"":254.12}"
+2026-11-30T19:37:45Z,google,mexem:APR0,google_finance,BME:AMP,4.7,EUR,2026-11-30,ok,"{""cierre_anterior"":4.59}"
+2026-11-30T19:37:45Z,google,mexem:CRML,google_finance,NASDAQ:CRML,3.04,USD,2026-11-30,ok,"{""cierre_anterior"":2.99}"
+2026-11-30T19:37:45Z,google,mexem:DMX,google_finance,CVE:DMX,0.31,CAD,2026-11-30,ok,"{""cierre_anterior"":0.36}"
+2026-11-30T19:37:45Z,google,mexem:E5S1,google_finance,FRA:E5S1,8.85,EUR,2026-11-30,ok,"{""cierre_anterior"":8.8}"
+2026-11-30T19:37:45Z,google,mexem:ERO,google_finance,NYSE:ERO,21.55,USD,2026-11-30,ok,"{""cierre_anterior"":21.6}"
+2026-11-30T19:37:45Z,google,mexem:GOOGL,google_finance,NASDAQ:GOOGL,292.34,USD,2026-11-30,ok,"{""cierre_anterior"":274.96}"
+2026-11-30T19:37:45Z,google,mexem:HUMA,google_finance,NASDAQ:HUMA,0.52,USD,2026-11-30,ok,"{""cierre_anterior"":0.52}"
+2026-11-30T19:37:45Z,google,mexem:IDR,google_finance,BME:IDR,58.56,EUR,2026-11-30,ok,"{""cierre_anterior"":57.38}"
+2026-11-30T19:37:45Z,google,mexem:KRKNF,google_finance,OTCMKTS:KRKNF,2.08,USD,2026-11-30,ok,"{""cierre_anterior"":1.99}"
+2026-11-30T19:37:45Z,google,mexem:META,google_finance,NASDAQ:META,631.8,USD,2026-11-30,ok,"{""cierre_anterior"":628.96}"
+2026-11-30T19:37:45Z,google,mexem:MP,google_finance,NYSE:MP,37.39,USD,2026-11-30,ok,"{""cierre_anterior"":35.81}"
+2026-11-30T19:37:45Z,google,mexem:NXT,google_finance,BME:NXT,0.94,EUR,2026-11-30,ok,"{""cierre_anterior"":0.92}"
+2026-11-30T19:37:45Z,google,mexem:OHLA,google_finance,BME:OHLA,0.35,EUR,2026-11-30,ok,"{""cierre_anterior"":0.34}"
+2026-11-30T19:37:45Z,google,mexem:PLTR,google_finance,NASDAQ:PLTR,171.65,USD,2026-11-30,ok,"{""cierre_anterior"":172.17}"
+2026-11-30T19:37:45Z,google,mexem:RIG,google_finance,NYSE:RIG,5.11,USD,2026-11-30,ok,"{""cierre_anterior"":5.18}"
+2026-11-30T19:37:45Z,google,mexem:TRE,google_finance,BME:TRE,31.44,EUR,2026-11-30,ok,"{""cierre_anterior"":30.24}"
+2026-11-30T19:37:45Z,google,bitcoin:btc,google_finance,CURRENCY:BTCEUR,53374.25889,EUR,2026-11-30,ok,
+2026-11-30T19:37:45Z,google,fx:eurusd,google_finance,CURRENCY:EURUSD,1.08883,USD,2026-11-30,ok,
+2026-11-30T19:37:45Z,google,trade-republic:Copper Miners USD (Acc),google_finance,LON:COPX,48.68,USD,2026-11-30,ok,"{""cierre_anterior"":47.7}"
+2026-11-30T19:37:45Z,google,trade-republic:Space Innovators USD (Acc),google_finance,LON:JEDI,67.69,USD,2026-11-30,ok,"{""cierre_anterior"":65.08}"
