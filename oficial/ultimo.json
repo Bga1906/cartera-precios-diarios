@@ -1,8 +1,8 @@
 {
  "activos": {
   "bitcoin:btc": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-11-29",
+   "estado_precio": "ok",
+   "fecha_dato": "2026-11-30",
    "fuente_elegida": "yahoo",
    "lecturas": [
     {
@@ -14,16 +14,16 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-11-29",
+     "fecha_dato": "2026-11-30",
      "fuente": "yahoo",
      "moneda": "EUR",
-     "precio": 54161.32
+     "precio": 54793.49
     }
    ],
    "moneda": "EUR",
-   "motivo": "google_finance difiere 1.08 % con la misma fecha",
-   "precio": 54161.32,
-   "precios_json_eur": 54161.32,
+   "motivo": "primera fuente al dia",
+   "precio": 54793.49,
+   "precios_json_eur": 54801.79,
    "tipo": "cripto"
   },
   "mexem:AMZN": {
@@ -537,7 +537,7 @@
   },
   "myinvestor-cobas:ES0173311103": {
    "decimales_de": "yahoo",
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-11-25",
    "fuente_elegida": "ft",
    "lecturas": [
@@ -571,7 +571,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
+   "motivo": "decimales de yahoo (mismo VL); el dato tiene 3 dias de atraso",
    "precio": 30.068740844726562,
    "precio_ft": 30.07,
    "precios_json_eur": 30.068740844726562,
@@ -607,7 +607,7 @@
   },
   "myinvestor-cobas:IE000ZYRH0Q7": {
    "decimales_de": "yahoo",
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-11-25",
    "fuente_elegida": "ft",
    "lecturas": [
@@ -634,7 +634,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
+   "motivo": "decimales de yahoo (mismo VL); el dato tiene 3 dias de atraso",
    "precio": 11.982000350952148,
    "precio_ft": 11.98,
    "precios_json_eur": 11.982000350952148,
@@ -642,7 +642,7 @@
   },
   "myinvestor-cobas:IE00BM95B621": {
    "decimales_de": "yahoo",
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-11-25",
    "fuente_elegida": "ft",
    "lecturas": [
@@ -669,7 +669,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
+   "motivo": "decimales de yahoo (mismo VL); el dato tiene 3 dias de atraso",
    "precio": 29.979999542236328,
    "precio_ft": 29.98,
    "precios_json_eur": 29.979999542236328,
@@ -745,28 +745,28 @@
   },
   "oro-fisico:joyeria": {
    "estado_precio": "ok",
-   "fecha_dato": "2026-11-29",
+   "fecha_dato": "2026-11-30",
    "fuente_elegida": "gold-api",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-11-29",
+     "fecha_dato": "2026-11-30",
      "fuente": "gold-api",
      "moneda": "USD",
-     "precio": 3650.0
+     "precio": 3702.469971
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-11-27",
+     "fecha_dato": "2026-11-29",
      "fuente": "yahoo",
      "moneda": "USD",
-     "precio": 3668.5
+     "precio": 3707.5
     }
    ],
    "moneda": "USD",
    "motivo": "primera fuente al dia",
-   "precio": 3650.0,
-   "precios_json_eur": 80.3255167761423,
+   "precio": 3702.469971,
+   "precios_json_eur": 81.48022295033522,
    "tipo": "materia_prima"
   },
   "trade-republic:Copper Miners USD (Acc)": {
@@ -879,11 +879,11 @@
    "tipo": "etf"
   }
  },
- "fecha": "2026-11-29",
- "hasta": "2026-11-29T16:14:13Z",
+ "fecha": "2026-11-30",
+ "hasta": "2026-11-30T01:46:02Z",
  "resumen": {
-  "dudoso": 2,
-  "ok": 29
+  "dudoso": 4,
+  "ok": 27
  },
  "version": 1
 }
