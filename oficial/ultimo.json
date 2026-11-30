@@ -1,16 +1,16 @@
 {
  "activos": {
   "bitcoin:btc": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-11-30",
    "fuente_elegida": "yahoo",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-11-29",
+     "fecha_dato": "2026-11-30",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 54746.5409
+     "precio": 55219.62006
     },
     {
      "estado": "ok",
@@ -21,7 +21,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
+   "motivo": "google_finance difiere 0.78 % con la misma fecha",
    "precio": 54793.49,
    "precios_json_eur": 54801.79,
    "tipo": "cripto"
@@ -880,10 +880,10 @@
   }
  },
  "fecha": "2026-11-30",
- "hasta": "2026-11-30T03:00:10Z",
+ "hasta": "2026-11-30T03:39:23Z",
  "resumen": {
-  "dudoso": 4,
-  "ok": 27
+  "dudoso": 5,
+  "ok": 26
  },
  "version": 1
 }
