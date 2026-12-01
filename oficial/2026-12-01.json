@@ -472,11 +472,11 @@
      "precio": 217.95
     },
     {
-     "estado": "HTTP 500",
-     "fecha_dato": null,
+     "estado": "ok",
+     "fecha_dato": "2026-11-25",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": null
+     "precio": 210.67
     },
     {
      "estado": "ok",
@@ -549,11 +549,11 @@
      "precio": 30.07
     },
     {
-     "estado": "HTTP 500",
-     "fecha_dato": null,
+     "estado": "ok",
+     "fecha_dato": "2026-11-23",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": null
+     "precio": 29.96
     },
     {
      "estado": "ok",
@@ -694,11 +694,11 @@
      "precio": 117.66
     },
     {
-     "estado": "HTTP 500",
-     "fecha_dato": null,
+     "estado": "ok",
+     "fecha_dato": "2026-11-25",
      "fuente": "renta4",
      "moneda": "EUR",
-     "precio": null
+     "precio": 116.64
     },
     {
      "estado": "ok",
@@ -878,7 +878,7 @@
   }
  },
  "fecha": "2026-12-01",
- "hasta": "2026-12-01T09:34:17Z",
+ "hasta": "2026-12-01T10:16:30Z",
  "resumen": {
   "dudoso": 7,
   "ok": 24
