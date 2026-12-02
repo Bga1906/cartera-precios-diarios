@@ -221,7 +221,7 @@ def test_ticker_nuevo_que_falla_no_rompe_el_resto(red):
     assert activos["benchmark:sp500-tr"]["ok"] is False and activos["benchmark:sp500-tr"]["error"] == "HTTP 404"
     assert activos["benchmark:russell-2000"]["ok"] is False and "boom" in activos["benchmark:russell-2000"]["error"]
     assert activos["benchmark:sp500"]["ok"] is True
-    assert len(activos) == 1 + 1 + 15 + 5 + 8 + 1 + len(f.cargar_catalogo())  # ningun activo se pierde
+    assert len(activos) == 1 + 1 + 15 + 6 + 8 + 1 + len(f.cargar_catalogo())  # ningun activo se pierde
 
 
 def test_todos_los_benchmarks_del_catalogo_se_capturan(red):
