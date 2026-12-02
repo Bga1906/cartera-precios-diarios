@@ -417,24 +417,23 @@
    "tipo": "accion"
   },
   "myinvestor-cobas:ES0124037013": {
-   "decimales_de": "yahoo",
    "estado_precio": "ok",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-11-30",
+     "fecha_dato": "2026-12-01",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 295.9
+     "precio": 298.09
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-11-30",
+     "fecha_dato": "2026-12-01",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": 295.9008
+     "precio": 298.094125
     },
     {
      "estado": "ok",
@@ -452,9 +451,8 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
-   "precio": 295.9007873535156,
-   "precio_ft": 295.9,
+   "motivo": "primera fuente al dia",
+   "precio": 298.09,
    "precios_json_eur": 295.9007873535156,
    "tipo": "fondo"
   },
@@ -472,11 +470,11 @@
      "precio": 217.93
     },
     {
-     "estado": "URLError: <urlopen error timed out>",
-     "fecha_dato": null,
+     "estado": "ok",
+     "fecha_dato": "2026-11-25",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": null
+     "precio": 210.67
     },
     {
      "estado": "ok",
@@ -549,11 +547,11 @@
      "precio": 30.41
     },
     {
-     "estado": "URLError: <urlopen error timed out>",
-     "fecha_dato": null,
+     "estado": "ok",
+     "fecha_dato": "2026-11-26",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": null
+     "precio": 30.41
     },
     {
      "estado": "ok",
@@ -578,17 +576,16 @@
    "tipo": "fondo"
   },
   "myinvestor-cobas:IE000QAZP7L2": {
-   "decimales_de": "yahoo",
    "estado_precio": "ok",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-11-30",
+     "fecha_dato": "2026-12-01",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 13.22
+     "precio": 13.25
     },
     {
      "estado": "ok",
@@ -599,24 +596,22 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
-   "precio": 13.223999977111816,
-   "precio_ft": 13.22,
+   "motivo": "primera fuente al dia",
+   "precio": 13.25,
    "precios_json_eur": 13.223999977111816,
    "tipo": "fondo"
   },
   "myinvestor-cobas:IE000ZYRH0Q7": {
-   "decimales_de": "yahoo",
    "estado_precio": "ok",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-11-30",
+     "fecha_dato": "2026-12-01",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 12.35
+     "precio": 12.45
     },
     {
      "estado": "ok",
@@ -634,24 +629,22 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
-   "precio": 12.347999572753906,
-   "precio_ft": 12.35,
+   "motivo": "primera fuente al dia",
+   "precio": 12.45,
    "precios_json_eur": 12.347999572753906,
    "tipo": "fondo"
   },
   "myinvestor-cobas:IE00BM95B621": {
-   "decimales_de": "yahoo",
    "estado_precio": "ok",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-11-30",
+     "fecha_dato": "2026-12-01",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 32.91
+     "precio": 34.1
     },
     {
      "estado": "ok",
@@ -669,9 +662,8 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
-   "precio": 32.90999984741211,
-   "precio_ft": 32.91,
+   "motivo": "primera fuente al dia",
+   "precio": 34.1,
    "precios_json_eur": 32.90999984741211,
    "tipo": "fondo"
   },
@@ -696,11 +688,11 @@
      "precio": 121.87
     },
     {
-     "estado": "URLError: <urlopen error timed out>",
-     "fecha_dato": null,
+     "estado": "ok",
+     "fecha_dato": "2026-11-25",
      "fuente": "renta4",
      "moneda": "EUR",
-     "precio": null
+     "precio": 116.64
     },
     {
      "estado": "ok",
@@ -899,7 +891,7 @@
   }
  },
  "fecha": "2026-12-02",
- "hasta": "2026-12-02T15:54:08Z",
+ "hasta": "2026-12-02T16:26:58Z",
  "resumen": {
   "dudoso": 4,
   "ok": 28
