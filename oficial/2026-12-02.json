@@ -795,6 +795,16 @@
    "precios_json_eur": 45.415,
    "tipo": "etf"
   },
+  "trade-republic:FTSE All-World High Dividend Yield USD (Dist)": {
+   "estado_precio": "sin_dato",
+   "fecha_dato": null,
+   "fuente_elegida": null,
+   "lecturas": [],
+   "moneda": "EUR",
+   "motivo": "ninguna fuente dio un dato valido",
+   "precio": null,
+   "tipo": "etf"
+  },
   "trade-republic:Physical Gold USD (Acc)": {
    "estado_precio": "ok",
    "fecha_dato": "2026-12-01",
@@ -880,10 +890,11 @@
   }
  },
  "fecha": "2026-12-02",
- "hasta": "2026-12-02T04:27:18Z",
+ "hasta": "2026-12-02T11:00:44Z",
  "resumen": {
   "dudoso": 15,
-  "ok": 16
+  "ok": 16,
+  "sin_dato": 1
  },
  "version": 1
 }
