@@ -1,9 +1,9 @@
 {
- "generado_en": "2026-12-02T03:20:59Z",
+ "generado_en": "2026-12-02T04:27:18Z",
  "ventana_dias": 3,
  "origenes": {
   "github": {
-   "ultima_captura_utc": "2026-12-01T11:57:00Z",
+   "ultima_captura_utc": "2026-12-02T04:25:00Z",
    "lineas": 522
   },
   "google": {
@@ -13,12 +13,12 @@
  },
  "fuentes": {
   "github/ft": {
-   "ultima_captura_utc": "2026-12-01T11:57:00Z",
+   "ultima_captura_utc": "2026-12-02T04:25:00Z",
    "ok": 80,
    "fallos": 0
   },
   "github/gestora": {
-   "ultima_captura_utc": "2026-12-01T11:57:00Z",
+   "ultima_captura_utc": "2026-12-02T04:25:00Z",
    "ok": 14,
    "fallos": 16
   },
@@ -28,17 +28,17 @@
    "fallos": 0
   },
   "github/quefondos": {
-   "ultima_captura_utc": "2026-12-01T11:57:00Z",
+   "ultima_captura_utc": "2026-12-02T04:25:00Z",
    "ok": 80,
    "fallos": 0
   },
   "github/renta4": {
-   "ultima_captura_utc": "2026-12-01T11:57:00Z",
+   "ultima_captura_utc": "2026-12-02T04:25:00Z",
    "ok": 2,
    "fallos": 8
   },
   "github/yahoo": {
-   "ultima_captura_utc": "2026-12-01T11:57:00Z",
+   "ultima_captura_utc": "2026-12-02T04:25:00Z",
    "ok": 320,
    "fallos": 0
   },
@@ -49,7 +49,7 @@
   }
  },
  "oficial": {
-  "dudoso": 21,
-  "ok": 10
+  "dudoso": 15,
+  "ok": 16
  }
 }
