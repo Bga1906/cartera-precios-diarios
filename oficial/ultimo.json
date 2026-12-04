@@ -494,7 +494,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL); el dato tiene 3 dias de atraso",
+   "motivo": "decimales de yahoo (mismo VL); el dato tiene 4 dias de atraso",
    "precio": 217.9264678955078,
    "precio_ft": 217.93,
    "precios_json_eur": 217.9264678955078,
@@ -537,7 +537,7 @@
   },
   "myinvestor-cobas:ES0173311103": {
    "decimales_de": "yahoo",
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-01",
    "fuente_elegida": "ft",
    "lecturas": [
@@ -571,7 +571,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
+   "motivo": "decimales de yahoo (mismo VL); el dato tiene 3 dias de atraso",
    "precio": 31.24410057067871,
    "precio_ft": 31.24,
    "precios_json_eur": 31.04564094543457,
@@ -718,7 +718,7 @@
    "tipo": "fondo"
   },
   "myinvestor:plan-pensiones": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-01",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -738,7 +738,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
+   "motivo": "el dato tiene 3 dias de atraso",
    "precio": 20.169830322265625,
    "precios_json_eur": 20.169830322265625,
    "tipo": "plan"
@@ -898,11 +898,11 @@
    "tipo": "etf"
   }
  },
- "fecha": "2026-12-03",
- "hasta": "2026-12-03T22:11:27Z",
+ "fecha": "2026-12-04",
+ "hasta": "2026-12-04T05:28:15Z",
  "resumen": {
-  "dudoso": 5,
-  "ok": 27
+  "dudoso": 7,
+  "ok": 25
  },
  "version": 1
 }
