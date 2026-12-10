@@ -1,5 +1,5 @@
 {
- "generado_en": "2026-12-10T11:23:25Z",
+ "generado_en": "2026-12-10T20:00:47Z",
  "ventana_dias": 3,
  "origenes": {
   "github": {
@@ -50,6 +50,7 @@
  },
  "oficial": {
   "dudoso": 7,
-  "ok": 25
+  "ok": 24,
+  "sin_dato": 1
  }
 }
