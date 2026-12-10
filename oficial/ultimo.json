@@ -438,10 +438,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-03",
+     "fecha_dato": "2026-12-04",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 297.382431
+     "precio": 297.336053
     },
     {
      "estado": "ok",
@@ -480,10 +480,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-03",
+     "fecha_dato": "2026-12-08",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 219.011269
+     "precio": 219.586443
     },
     {
      "estado": "ok",
@@ -515,10 +515,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-03",
+     "fecha_dato": "2026-12-08",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 1.308028
+     "precio": 1.290801
     },
     {
      "estado": "ok",
@@ -557,10 +557,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-02",
+     "fecha_dato": "2026-12-07",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 31.38995
+     "precio": 30.8435
     },
     {
      "estado": "ok",
@@ -620,10 +620,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-03",
+     "fecha_dato": "2026-12-08",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 12.552
+     "precio": 12.294
     },
     {
      "estado": "ok",
@@ -655,10 +655,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-03",
+     "fecha_dato": "2026-12-08",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 34.86
+     "precio": 32.31
     },
     {
      "estado": "ok",
@@ -690,17 +690,17 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-02",
+     "fecha_dato": "2026-12-07",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 122.53
+     "precio": 120.44
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-07",
+     "fecha_dato": "2026-12-08",
      "fuente": "renta4",
      "moneda": "EUR",
-     "precio": 120.44
+     "precio": 121.72
     },
     {
      "estado": "ok",
@@ -724,10 +724,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-02",
+     "fecha_dato": "2026-12-04",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 20.22333
+     "precio": 20.07596
     },
     {
      "estado": "ok",
@@ -899,7 +899,7 @@
   }
  },
  "fecha": "2026-12-10",
- "hasta": "2026-12-10T08:41:45Z",
+ "hasta": "2026-12-10T09:00:28Z",
  "resumen": {
   "dudoso": 3,
   "ok": 29
