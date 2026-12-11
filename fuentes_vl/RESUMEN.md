@@ -3,7 +3,7 @@
 Generado automáticamente por `fuentes_vl/comparar_fuentes.py` (GitHub Actions, 09:15 y 22:40 aprox.).
 Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del dato. Retraso = días hábiles que una fuente va por detrás de la más al día para ese mismo fondo o índice.
 
-## Última captura: 2026-12-11 12:12
+## Última captura: 2026-12-11 13:09
 
 | Tipo | Instrumento | Fuente | Precio | Fecha del dato | Desfase (háb.) | Retraso vs mejor | Estado |
 |---|---|---|---|---|---|---|---|
@@ -36,12 +36,12 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 | fondo | cobas-seleccion | gestora | 297.198 | 2026-12-09 | 2 | 0 | OK (gestora) |
 | plan | plan-myinvestor-indexado-global | Yahoo | 19.8676 | 2026-12-09 | 2 | 0 | OK |
 | plan | plan-myinvestor-indexado-global | quefondos | 19.8676 | 2026-12-09 | 2 | 0 | OK |
-| indice | msci-world-nr-usd | Yahoo | 14745.7 | 2026-12-11 | 0 | 0 | OK |
-| indice | msci-acwi-nr-eur | Yahoo | 502.57 | 2026-12-11 | 0 | 0 | OK |
-| indice | msci-em-nr-eur | Yahoo | 696.16 | 2026-12-11 | 0 | 0 | OK |
-| indice | msci-em-nr-eur-alt | Yahoo | 696.23 | 2026-12-11 | 0 | 0 | OK |
-| indice | msci-europe-nr-eur | Yahoo | 445.18 | 2026-12-11 | 0 | 0 | OK |
-| indice | msci-china-nr-eur | Yahoo | 455.53 | 2026-12-11 | 0 | 0 | OK |
+| indice | msci-world-nr-usd | Yahoo | 14752 | 2026-12-11 | 0 | 0 | OK |
+| indice | msci-acwi-nr-eur | Yahoo | 502.83 | 2026-12-11 | 0 | 0 | OK |
+| indice | msci-em-nr-eur | Yahoo | 696.54 | 2026-12-11 | 0 | 0 | OK |
+| indice | msci-em-nr-eur-alt | Yahoo | 696.56 | 2026-12-11 | 0 | 0 | OK |
+| indice | msci-europe-nr-eur | Yahoo | 446.35 | 2026-12-11 | 0 | 0 | OK |
+| indice | msci-china-nr-eur | Yahoo | 455.54 | 2026-12-11 | 0 | 0 | OK |
 | indice | dj-global-technology | Yahoo | 4456.06 | 2026-12-11 | 0 | 0 | OK |
 
 ## Avisos
@@ -52,11 +52,11 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 
 | Tipo | Fuente | Capturas | Con dato | Desfase medio (háb.) | Retraso medio vs mejor | Veces la más al día |
 |---|---|---|---|---|---|---|
-| fondo | FT | 520 | 100% | 1.8 | 0.0 | 514 |
-| fondo | Renta 4 | 65 | 69% | 2.6 | 1.0 | 10 |
-| fondo | Yahoo | 520 | 100% | 2.0 | 0.2 | 447 |
-| fondo | gestora | 195 | 79% | 2.6 | 0.4 | 127 |
-| fondo | quefondos | 455 | 100% | 2.6 | 0.7 | 225 |
-| indice | Yahoo | 455 | 100% | 0.2 | 0.0 | 455 |
-| plan | Yahoo | 65 | 100% | 2.1 | 0.1 | 60 |
-| plan | quefondos | 65 | 100% | 3.0 | 0.9 | 22 |
+| fondo | FT | 528 | 100% | 1.8 | 0.0 | 522 |
+| fondo | Renta 4 | 66 | 70% | 2.6 | 1.0 | 11 |
+| fondo | Yahoo | 528 | 100% | 2.0 | 0.1 | 455 |
+| fondo | gestora | 198 | 80% | 2.6 | 0.4 | 130 |
+| fondo | quefondos | 462 | 100% | 2.6 | 0.7 | 230 |
+| indice | Yahoo | 462 | 100% | 0.2 | 0.0 | 462 |
+| plan | Yahoo | 66 | 100% | 2.1 | 0.1 | 61 |
+| plan | quefondos | 66 | 100% | 3.0 | 0.9 | 23 |
