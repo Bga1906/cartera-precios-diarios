@@ -3,7 +3,7 @@
 Generado automáticamente por `fuentes_vl/comparar_fuentes.py` (GitHub Actions, 09:15 y 22:40 aprox.).
 Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del dato. Retraso = días hábiles que una fuente va por detrás de la más al día para ese mismo fondo o índice.
 
-## Última captura: 2026-12-12 06:57
+## Última captura: 2026-12-12 11:43
 
 | Tipo | Instrumento | Fuente | Precio | Fecha del dato | Desfase (háb.) | Retraso vs mejor | Estado |
 |---|---|---|---|---|---|---|---|
@@ -52,11 +52,11 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 
 | Tipo | Fuente | Capturas | Con dato | Desfase medio (háb.) | Retraso medio vs mejor | Veces la más al día |
 |---|---|---|---|---|---|---|
-| fondo | FT | 520 | 100% | 1.8 | 0.0 | 514 |
-| fondo | Renta 4 | 65 | 74% | 2.6 | 1.0 | 11 |
-| fondo | Yahoo | 520 | 100% | 1.9 | 0.1 | 459 |
-| fondo | gestora | 195 | 83% | 2.6 | 0.4 | 131 |
-| fondo | quefondos | 455 | 100% | 2.6 | 0.7 | 232 |
-| indice | Yahoo | 455 | 100% | 0.2 | 0.0 | 455 |
-| plan | Yahoo | 65 | 100% | 2.1 | 0.1 | 60 |
-| plan | quefondos | 65 | 100% | 2.9 | 0.9 | 25 |
+| fondo | FT | 528 | 100% | 1.8 | 0.0 | 522 |
+| fondo | Renta 4 | 66 | 74% | 2.6 | 1.0 | 11 |
+| fondo | Yahoo | 528 | 100% | 1.9 | 0.1 | 467 |
+| fondo | gestora | 198 | 83% | 2.6 | 0.4 | 133 |
+| fondo | quefondos | 462 | 100% | 2.5 | 0.7 | 238 |
+| indice | Yahoo | 462 | 100% | 0.2 | 0.0 | 462 |
+| plan | Yahoo | 66 | 100% | 2.1 | 0.1 | 61 |
+| plan | quefondos | 66 | 100% | 2.9 | 0.8 | 26 |
