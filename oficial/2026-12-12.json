@@ -438,10 +438,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-09",
+     "fecha_dato": "2026-12-10",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 297.197763
+     "precio": 297.186517
     },
     {
      "estado": "ok",
@@ -480,10 +480,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-08",
+     "fecha_dato": "2026-12-10",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 219.586443
+     "precio": 218.444686
     },
     {
      "estado": "ok",
@@ -515,10 +515,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-09",
+     "fecha_dato": "2026-12-10",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 1.303194
+     "precio": 1.286953
     },
     {
      "estado": "ok",
@@ -557,10 +557,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-08",
+     "fecha_dato": "2026-12-09",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 30.8487
+     "precio": 30.92154
     },
     {
      "estado": "ok",
@@ -618,10 +618,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-09",
+     "fecha_dato": "2026-12-10",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 12.289
+     "precio": 12.08
     },
     {
      "estado": "ok",
@@ -653,10 +653,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-09",
+     "fecha_dato": "2026-12-10",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 32.56
+     "precio": 31.98
     },
     {
      "estado": "ok",
@@ -688,10 +688,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-08",
+     "fecha_dato": "2026-12-09",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 121.72
+     "precio": 121.02
     },
     {
      "estado": "ok",
@@ -717,27 +717,27 @@
   },
   "myinvestor:plan-pensiones": {
    "estado_precio": "ok",
-   "fecha_dato": "2026-12-09",
+   "fecha_dato": "2026-12-10",
    "fuente_elegida": "yahoo",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-09",
+     "fecha_dato": "2026-12-10",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 19.86761
+     "precio": 19.64136
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-09",
+     "fecha_dato": "2026-12-10",
      "fuente": "yahoo",
      "moneda": "EUR",
-     "precio": 19.86762046813965
+     "precio": 19.64137077331543
     }
    ],
    "moneda": "EUR",
    "motivo": "primera fuente al dia",
-   "precio": 19.86762046813965,
+   "precio": 19.64137077331543,
    "precios_json_eur": 19.86762046813965,
    "tipo": "plan"
   },
@@ -897,7 +897,7 @@
   }
  },
  "fecha": "2026-12-12",
- "hasta": "2026-12-12T00:28:45Z",
+ "hasta": "2026-12-12T05:57:32Z",
  "resumen": {
   "dudoso": 4,
   "ok": 28
