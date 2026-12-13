@@ -10,7 +10,7 @@
      "fecha_dato": "2026-12-13",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 44702.17546
+     "precio": 44381.92338
     },
     {
      "estado": "ok",
@@ -21,7 +21,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "google_finance difiere 0.62 % con la misma fecha",
+   "motivo": "google_finance difiere 1.33 % con la misma fecha",
    "precio": 44981.1,
    "precios_json_eur": 44979.49,
    "tipo": "cripto"
@@ -897,7 +897,7 @@
   }
  },
  "fecha": "2026-12-13",
- "hasta": "2026-12-13T19:23:16Z",
+ "hasta": "2026-12-13T22:04:44Z",
  "resumen": {
   "dudoso": 2,
   "ok": 30
