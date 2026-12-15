@@ -480,10 +480,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-10",
+     "fecha_dato": "2026-12-11",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 218.444686
+     "precio": 218.153702
     },
     {
      "estado": "ok",
@@ -515,10 +515,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-10",
+     "fecha_dato": "2026-12-11",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 1.286953
+     "precio": 1.290238
     },
     {
      "estado": "ok",
@@ -557,10 +557,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-09",
+     "fecha_dato": "2026-12-10",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 30.92154
+     "precio": 30.64715
     },
     {
      "estado": "ok",
@@ -620,10 +620,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-10",
+     "fecha_dato": "2026-12-11",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 12.08
+     "precio": 12.062
     },
     {
      "estado": "ok",
@@ -655,10 +655,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-10",
+     "fecha_dato": "2026-12-11",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 31.98
+     "precio": 32.18
     },
     {
      "estado": "ok",
@@ -690,10 +690,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-09",
+     "fecha_dato": "2026-12-10",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 121.02
+     "precio": 122.47
     },
     {
      "estado": "ok",
@@ -899,7 +899,7 @@
   }
  },
  "fecha": "2026-12-15",
- "hasta": "2026-12-15T03:34:29Z",
+ "hasta": "2026-12-15T10:09:13Z",
  "resumen": {
   "dudoso": 16,
   "ok": 16
