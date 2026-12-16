@@ -639,17 +639,16 @@
    "tipo": "fondo"
   },
   "myinvestor-cobas:IE00BM95B621": {
-   "decimales_de": "yahoo",
    "estado_precio": "ok",
-   "fecha_dato": "2026-12-14",
+   "fecha_dato": "2026-12-15",
    "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-14",
+     "fecha_dato": "2026-12-15",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 32.18
+     "precio": 32.09
     },
     {
      "estado": "ok",
@@ -667,9 +666,8 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
-   "precio": 32.18000030517578,
-   "precio_ft": 32.18,
+   "motivo": "primera fuente al dia",
+   "precio": 32.09,
    "precios_json_eur": 32.18000030517578,
    "tipo": "fondo"
   },
@@ -897,7 +895,7 @@
   }
  },
  "fecha": "2026-12-16",
- "hasta": "2026-12-16T09:56:28Z",
+ "hasta": "2026-12-16T10:14:20Z",
  "resumen": {
   "dudoso": 7,
   "ok": 25
