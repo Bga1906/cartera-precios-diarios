@@ -471,10 +471,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-11",
+     "fecha_dato": "2026-12-14",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": 218.15
+     "precio": 217.84
     },
     {
      "estado": "ok",
@@ -695,10 +695,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-11",
+     "fecha_dato": "2026-12-14",
      "fuente": "renta4",
      "moneda": "EUR",
-     "precio": 122.27
+     "precio": 123.34
     },
     {
      "estado": "ok",
@@ -897,7 +897,7 @@
   }
  },
  "fecha": "2026-12-16",
- "hasta": "2026-12-16T09:04:43Z",
+ "hasta": "2026-12-16T09:19:50Z",
  "resumen": {
   "dudoso": 4,
   "ok": 28
