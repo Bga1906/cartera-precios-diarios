@@ -1,16 +1,16 @@
 {
  "activos": {
   "bitcoin:btc": {
-   "estado_precio": "dudoso",
+   "estado_precio": "ok",
    "fecha_dato": "2026-12-15",
    "fuente_elegida": "yahoo",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-15",
+     "fecha_dato": "2026-12-16",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 41886.53076
+     "precio": 41433.47807
     },
     {
      "estado": "ok",
@@ -21,7 +21,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "google_finance difiere 0.57 % con la misma fecha",
+   "motivo": "primera fuente al dia",
    "precio": 42126.67,
    "precios_json_eur": 42107.69,
    "tipo": "cripto"
@@ -36,7 +36,7 @@
      "fecha_dato": "2026-12-15",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 254.08
+     "precio": 250.87
     },
     {
      "estado": "ok",
@@ -47,13 +47,13 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "google_finance difiere 0.80 % con la misma fecha",
+   "motivo": "google_finance difiere 2.05 % con la misma fecha",
    "precio": 256.125,
    "precios_json_eur": 238.16719360238054,
    "tipo": "accion"
   },
   "mexem:APR0": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-15",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -62,7 +62,7 @@
      "fecha_dato": "2026-12-15",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 4.72
+     "precio": 4.74
     },
     {
      "estado": "ok",
@@ -73,7 +73,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
+   "motivo": "google_finance difiere 0.53 % con la misma fecha",
    "precio": 4.715,
    "precios_json_eur": 4.715,
    "tipo": "accion"
@@ -88,7 +88,7 @@
      "fecha_dato": "2026-12-15",
      "fuente": "google_finance",
      "moneda": "CAD",
-     "precio": 0.19
+     "precio": 0.2
     },
     {
      "estado": "ok",
@@ -99,7 +99,7 @@
     }
    ],
    "moneda": "CAD",
-   "motivo": "google_finance difiere 2.70 % con la misma fecha",
+   "motivo": "google_finance difiere 8.11 % con la misma fecha",
    "precio": 0.185,
    "precios_json_eur": 0.11930096085638744,
    "tipo": "accion"
@@ -140,7 +140,7 @@
      "fecha_dato": "2026-12-15",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 19.66
+     "precio": 19.15
     },
     {
      "estado": "ok",
@@ -151,7 +151,7 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "google_finance difiere 1.60 % con la misma fecha",
+   "motivo": "google_finance difiere 4.15 % con la misma fecha",
    "precio": 19.98,
    "precios_json_eur": 18.579133345731822,
    "tipo": "accion"
@@ -166,7 +166,7 @@
      "fecha_dato": "2026-12-15",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 265.67
+     "precio": 262.57
     },
     {
      "estado": "ok",
@@ -177,13 +177,13 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "google_finance difiere 1.00 % con la misma fecha",
+   "motivo": "google_finance difiere 2.15 % con la misma fecha",
    "precio": 268.345,
    "precios_json_eur": 249.53040729031062,
    "tipo": "accion"
   },
   "mexem:IDR": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-15",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -192,7 +192,7 @@
      "fecha_dato": "2026-12-15",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 67.66
+     "precio": 68.14
     },
     {
      "estado": "ok",
@@ -203,7 +203,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
+   "motivo": "google_finance difiere 0.56 % con la misma fecha",
    "precio": 67.76,
    "precios_json_eur": 67.76,
    "tipo": "accion"
@@ -235,7 +235,7 @@
    "tipo": "accion"
   },
   "mexem:META": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-15",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -244,7 +244,7 @@
      "fecha_dato": "2026-12-15",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 670.2
+     "precio": 657.72
     },
     {
      "estado": "ok",
@@ -255,7 +255,7 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "primera fuente al dia",
+   "motivo": "google_finance difiere 2.08 % con la misma fecha",
    "precio": 671.705,
    "precios_json_eur": 624.6094476473871,
    "tipo": "accion"
@@ -270,7 +270,7 @@
      "fecha_dato": "2026-12-15",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 33.23
+     "precio": 33.18
     },
     {
      "estado": "ok",
@@ -281,7 +281,7 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "google_finance difiere 1.63 % con la misma fecha",
+   "motivo": "google_finance difiere 1.78 % con la misma fecha",
    "precio": 33.78,
    "precios_json_eur": 31.41156778872978,
    "tipo": "accion"
@@ -348,7 +348,7 @@
      "fecha_dato": "2026-12-15",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 179.03
+     "precio": 177.96
     },
     {
      "estado": "ok",
@@ -374,7 +374,7 @@
      "fecha_dato": "2026-12-15",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 4.38
+     "precio": 4.36
     },
     {
      "estado": "ok",
@@ -385,7 +385,7 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "google_finance difiere 0.90 % con la misma fecha",
+   "motivo": "google_finance difiere 1.36 % con la misma fecha",
    "precio": 4.42,
    "precios_json_eur": 4.110098567974707,
    "tipo": "accion"
@@ -400,7 +400,7 @@
      "fecha_dato": "2026-12-15",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 32.36
+     "precio": 32.52
     },
     {
      "estado": "ok",
@@ -767,7 +767,7 @@
      "fecha_dato": "2026-12-15",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 46.12
+     "precio": 46.14
     },
     {
      "estado": "ok",
@@ -850,7 +850,7 @@
      "fecha_dato": "2026-12-15",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 68.54
+     "precio": 68.48
     },
     {
      "estado": "ok",
@@ -887,10 +887,10 @@
   }
  },
  "fecha": "2026-12-16",
- "hasta": "2026-12-16T00:38:48Z",
+ "hasta": "2026-12-16T02:32:18Z",
  "resumen": {
-  "dudoso": 12,
-  "ok": 20
+  "dudoso": 14,
+  "ok": 18
  },
  "version": 1
 }
