@@ -3,7 +3,7 @@
 Generado automáticamente por `fuentes_vl/comparar_fuentes.py` (GitHub Actions, 09:15 y 22:40 aprox.).
 Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del dato. Retraso = días hábiles que una fuente va por detrás de la más al día para ese mismo fondo o índice.
 
-## Última captura: 2026-12-16 10:38
+## Última captura: 2026-12-16 11:13
 
 | Tipo | Instrumento | Fuente | Precio | Fecha del dato | Desfase (háb.) | Retraso vs mejor | Estado |
 |---|---|---|---|---|---|---|---|
@@ -23,9 +23,9 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 | fondo | numantia | FT | 30.76 | 2026-12-11 | 3 | 0 | OK (2 decimales) |
 | fondo | numantia | quefondos | 30.6471 | 2026-12-10 | 4 | 1 | OK |
 | fondo | numantia | gestora | 30.76 | 2026-12-11 | 3 | 0 | OK (gestora) |
-| fondo | polar-capital | Yahoo | 32.18 | 2026-12-14 | 2 | 0 | OK |
-| fondo | polar-capital | FT | 32.18 | 2026-12-14 | 2 | 0 | OK (2 decimales) |
-| fondo | polar-capital | quefondos | 32.18 | 2026-12-11 | 3 | 1 | OK |
+| fondo | polar-capital | Yahoo | 32.18 | 2026-12-14 | 2 | 1 | OK |
+| fondo | polar-capital | FT | 32.09 | 2026-12-15 | 1 | 0 | OK (2 decimales) |
+| fondo | polar-capital | quefondos | 32.18 | 2026-12-11 | 3 | 2 | OK |
 | fondo | pictet-china | Yahoo | 123.34 | 2026-12-14 | 2 | 0 | OK |
 | fondo | pictet-china | FT | 123.34 | 2026-12-14 | 2 | 0 | OK (2 decimales) |
 | fondo | pictet-china | quefondos | 122.47 | 2026-12-10 | 4 | 2 | OK |
@@ -36,17 +36,18 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 | fondo | cobas-seleccion | gestora | 294.755 | 2026-12-14 | 2 | 0 | OK (gestora) |
 | plan | plan-myinvestor-indexado-global | Yahoo | 19.5398 | 2026-12-14 | 2 | 0 | OK |
 | plan | plan-myinvestor-indexado-global | quefondos | 19.6414 | 2026-12-10 | 4 | 2 | OK |
-| indice | msci-world-nr-usd | Yahoo | 14431.1 | 2026-12-16 | 0 | 0 | OK |
-| indice | msci-acwi-nr-eur | Yahoo | 497.41 | 2026-12-16 | 0 | 0 | OK |
-| indice | msci-em-nr-eur | Yahoo | 695.57 | 2026-12-16 | 0 | 0 | OK |
-| indice | msci-em-nr-eur-alt | Yahoo | 695.6 | 2026-12-16 | 0 | 0 | OK |
-| indice | msci-europe-nr-eur | Yahoo | 439.26 | 2026-12-16 | 0 | 0 | OK |
-| indice | msci-china-nr-eur | Yahoo | 457.3 | 2026-12-16 | 0 | 0 | OK |
+| indice | msci-world-nr-usd | Yahoo | 14430.2 | 2026-12-16 | 0 | 0 | OK |
+| indice | msci-acwi-nr-eur | Yahoo | 497.23 | 2026-12-16 | 0 | 0 | OK |
+| indice | msci-em-nr-eur | Yahoo | 695.23 | 2026-12-16 | 0 | 0 | OK |
+| indice | msci-em-nr-eur-alt | Yahoo | 695.25 | 2026-12-16 | 0 | 0 | OK |
+| indice | msci-europe-nr-eur | Yahoo | 438.89 | 2026-12-16 | 0 | 0 | OK |
+| indice | msci-china-nr-eur | Yahoo | 457.18 | 2026-12-16 | 0 | 0 | OK |
 | indice | dj-global-technology | Yahoo | 4353.37 | 2026-12-16 | 0 | 0 | OK |
 
 ## Avisos
 
 - **numantia**: incluso la fuente más al día va 3 días hábiles atrasada.
+- polar-capital: quefondos va 2 días hábiles por detrás de la mejor fuente.
 - pictet-china: quefondos va 2 días hábiles por detrás de la mejor fuente.
 - cobas-seleccion: quefondos va 2 días hábiles por detrás de la mejor fuente.
 - plan-myinvestor-indexado-global: quefondos va 2 días hábiles por detrás de la mejor fuente.
@@ -55,11 +56,11 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 
 | Tipo | Fuente | Capturas | Con dato | Desfase medio (háb.) | Retraso medio vs mejor | Veces la más al día |
 |---|---|---|---|---|---|---|
-| fondo | FT | 544 | 100% | 1.8 | 0.0 | 537 |
-| fondo | Renta 4 | 68 | 97% | 2.4 | 0.9 | 17 |
-| fondo | Yahoo | 544 | 100% | 1.9 | 0.2 | 468 |
-| fondo | gestora | 204 | 98% | 2.5 | 0.3 | 164 |
-| fondo | quefondos | 476 | 100% | 2.5 | 0.7 | 233 |
-| indice | Yahoo | 476 | 100% | 0.2 | 0.0 | 476 |
-| plan | Yahoo | 68 | 100% | 2.1 | 0.1 | 63 |
-| plan | quefondos | 68 | 100% | 2.9 | 0.9 | 27 |
+| fondo | FT | 552 | 100% | 1.8 | 0.0 | 545 |
+| fondo | Renta 4 | 69 | 97% | 2.4 | 0.9 | 18 |
+| fondo | Yahoo | 552 | 100% | 1.9 | 0.2 | 475 |
+| fondo | gestora | 207 | 98% | 2.5 | 0.3 | 167 |
+| fondo | quefondos | 483 | 100% | 2.6 | 0.8 | 233 |
+| indice | Yahoo | 483 | 100% | 0.2 | 0.0 | 483 |
+| plan | Yahoo | 69 | 100% | 2.1 | 0.1 | 64 |
+| plan | quefondos | 69 | 100% | 2.9 | 0.9 | 27 |
