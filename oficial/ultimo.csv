@@ -1,33 +1,33 @@
 id,clave,tipo,precio,moneda,fecha_dato,estado,fuente,hasta
-bitcoin:btc,btc,cripto,41225.21,EUR,2026-12-16,dudoso,yahoo,2026-12-16T10:14:20Z
-mexem:AMZN,AMZN,accion,250.87,USD,2026-12-15,ok,yahoo,2026-12-16T10:14:20Z
-mexem:APR0,APR0,accion,4.73,EUR,2026-12-16,ok,yahoo,2026-12-16T10:14:20Z
-mexem:DMX,DMX,accion,0.195,CAD,2026-12-15,dudoso,yahoo,2026-12-16T10:14:20Z
-mexem:E5S1,E5S1,accion,8.7,EUR,2026-12-16,ok,yahoo,2026-12-16T10:14:20Z
-mexem:ERO,ERO,accion,19.15,USD,2026-12-15,ok,yahoo,2026-12-16T10:14:20Z
-mexem:GOOGL,GOOGL,accion,262.57,USD,2026-12-15,ok,yahoo,2026-12-16T10:14:20Z
-mexem:IDR,IDR,accion,68.76,EUR,2026-12-16,dudoso,yahoo,2026-12-16T10:14:20Z
-mexem:KRKNF,KRKNF,accion,2.11,USD,2026-12-15,ok,yahoo,2026-12-16T10:14:20Z
-mexem:META,META,accion,657.72,USD,2026-12-15,ok,yahoo,2026-12-16T10:14:20Z
-mexem:MP,MP,accion,33.18,USD,2026-12-15,ok,yahoo,2026-12-16T10:14:20Z
-mexem:NXT,NXT,accion,0.915,EUR,2026-12-16,dudoso,yahoo,2026-12-16T10:14:20Z
-mexem:OHLA,OHLA,accion,0.43,EUR,2026-12-16,dudoso,yahoo,2026-12-16T10:14:20Z
-mexem:PLTR,PLTR,accion,177.96,USD,2026-12-15,ok,yahoo,2026-12-16T10:14:20Z
-mexem:RIG,RIG,accion,4.36,USD,2026-12-15,ok,yahoo,2026-12-16T10:14:20Z
-mexem:TRE,TRE,accion,32.7,EUR,2026-12-16,ok,yahoo,2026-12-16T10:14:20Z
-myinvestor-cobas:ES0124037013,ES0124037013,fondo,294.75,EUR,2026-12-14,ok,ft,2026-12-16T10:14:20Z
-myinvestor-cobas:ES0146309002,ES0146309002,fondo,217.8448944091797,EUR,2026-12-14,ok,ft,2026-12-16T10:14:20Z
-myinvestor-cobas:ES0165243025,ES0165243025,fondo,1.286910057067871,EUR,2026-12-14,ok,ft,2026-12-16T10:14:20Z
-myinvestor-cobas:ES0173311103,ES0173311103,fondo,30.756929397583008,EUR,2026-12-11,dudoso,ft,2026-12-16T10:14:20Z
-myinvestor-cobas:IE000QAZP7L2,IE000QAZP7L2,fondo,12.753999710083008,EUR,2026-12-14,ok,ft,2026-12-16T10:14:20Z
-myinvestor-cobas:IE000ZYRH0Q7,IE000ZYRH0Q7,fondo,11.996000289916992,EUR,2026-12-14,ok,ft,2026-12-16T10:14:20Z
-myinvestor-cobas:IE00BM95B621,IE00BM95B621,fondo,32.09,EUR,2026-12-15,ok,ft,2026-12-16T10:14:20Z
-myinvestor-cobas:LU0625737910,LU0625737910,fondo,123.33999633789062,EUR,2026-12-14,ok,ft,2026-12-16T10:14:20Z
-myinvestor:plan-pensiones,plan-pensiones,plan,19.539779663085938,EUR,2026-12-14,ok,yahoo,2026-12-16T10:14:20Z
-oro-fisico:joyeria,joyeria,materia_prima,3664.75,USD,2026-12-16,dudoso,gold-api,2026-12-16T10:14:20Z
-trade-republic:Copper Miners USD (Acc),Copper Miners USD (Acc),etf,42.6,EUR,2026-12-16,ok,yahoo,2026-12-16T10:14:20Z
-trade-republic:FTSE All-World High Dividend Yield USD (Dist),FTSE All-World High Dividend Yield USD (Dist),etf,80.35,EUR,2026-12-16,ok,yahoo,2026-12-16T10:14:20Z
-trade-republic:Physical Gold USD (Acc),Physical Gold USD (Acc),etf,66.3,EUR,2026-12-16,ok,yahoo,2026-12-16T10:14:20Z
-trade-republic:Physical Silver,Physical Silver,etf,40.04,USD,2026-12-16,ok,yahoo,2026-12-16T10:14:20Z
-trade-republic:Space Innovators USD (Acc),Space Innovators USD (Acc),etf,63.41,EUR,2026-12-16,ok,yahoo,2026-12-16T10:14:20Z
-trade-republic:Uranium And Nuclear Technologies USD (Acc),Uranium And Nuclear Technologies USD (Acc),etf,34.83,EUR,2026-12-16,ok,yahoo,2026-12-16T10:14:20Z
+bitcoin:btc,btc,cripto,41225.21,EUR,2026-12-16,dudoso,yahoo,2026-12-16T15:34:09Z
+mexem:AMZN,AMZN,accion,250.87,USD,2026-12-15,ok,yahoo,2026-12-16T15:34:09Z
+mexem:APR0,APR0,accion,4.73,EUR,2026-12-16,ok,yahoo,2026-12-16T15:34:09Z
+mexem:DMX,DMX,accion,0.195,CAD,2026-12-15,dudoso,yahoo,2026-12-16T15:34:09Z
+mexem:E5S1,E5S1,accion,8.7,EUR,2026-12-16,ok,yahoo,2026-12-16T15:34:09Z
+mexem:ERO,ERO,accion,19.15,USD,2026-12-15,ok,yahoo,2026-12-16T15:34:09Z
+mexem:GOOGL,GOOGL,accion,262.57,USD,2026-12-15,ok,yahoo,2026-12-16T15:34:09Z
+mexem:IDR,IDR,accion,68.76,EUR,2026-12-16,dudoso,yahoo,2026-12-16T15:34:09Z
+mexem:KRKNF,KRKNF,accion,2.11,USD,2026-12-15,ok,yahoo,2026-12-16T15:34:09Z
+mexem:META,META,accion,657.72,USD,2026-12-15,ok,yahoo,2026-12-16T15:34:09Z
+mexem:MP,MP,accion,33.18,USD,2026-12-15,ok,yahoo,2026-12-16T15:34:09Z
+mexem:NXT,NXT,accion,0.915,EUR,2026-12-16,dudoso,yahoo,2026-12-16T15:34:09Z
+mexem:OHLA,OHLA,accion,0.43,EUR,2026-12-16,dudoso,yahoo,2026-12-16T15:34:09Z
+mexem:PLTR,PLTR,accion,177.96,USD,2026-12-15,ok,yahoo,2026-12-16T15:34:09Z
+mexem:RIG,RIG,accion,4.36,USD,2026-12-15,ok,yahoo,2026-12-16T15:34:09Z
+mexem:TRE,TRE,accion,32.7,EUR,2026-12-16,ok,yahoo,2026-12-16T15:34:09Z
+myinvestor-cobas:ES0124037013,ES0124037013,fondo,294.75,EUR,2026-12-14,ok,ft,2026-12-16T15:34:09Z
+myinvestor-cobas:ES0146309002,ES0146309002,fondo,217.8448944091797,EUR,2026-12-14,ok,ft,2026-12-16T15:34:09Z
+myinvestor-cobas:ES0165243025,ES0165243025,fondo,1.286910057067871,EUR,2026-12-14,ok,ft,2026-12-16T15:34:09Z
+myinvestor-cobas:ES0173311103,ES0173311103,fondo,30.756929397583008,EUR,2026-12-11,dudoso,ft,2026-12-16T15:34:09Z
+myinvestor-cobas:IE000QAZP7L2,IE000QAZP7L2,fondo,12.753999710083008,EUR,2026-12-14,ok,ft,2026-12-16T15:34:09Z
+myinvestor-cobas:IE000ZYRH0Q7,IE000ZYRH0Q7,fondo,11.996000289916992,EUR,2026-12-14,ok,ft,2026-12-16T15:34:09Z
+myinvestor-cobas:IE00BM95B621,IE00BM95B621,fondo,32.09,EUR,2026-12-15,ok,ft,2026-12-16T15:34:09Z
+myinvestor-cobas:LU0625737910,LU0625737910,fondo,123.33999633789062,EUR,2026-12-14,ok,ft,2026-12-16T15:34:09Z
+myinvestor:plan-pensiones,plan-pensiones,plan,19.539779663085938,EUR,2026-12-14,ok,yahoo,2026-12-16T15:34:09Z
+oro-fisico:joyeria,joyeria,materia_prima,3664.75,USD,2026-12-16,dudoso,gold-api,2026-12-16T15:34:09Z
+trade-republic:Copper Miners USD (Acc),Copper Miners USD (Acc),etf,42.6,EUR,2026-12-16,ok,yahoo,2026-12-16T15:34:09Z
+trade-republic:FTSE All-World High Dividend Yield USD (Dist),FTSE All-World High Dividend Yield USD (Dist),etf,80.35,EUR,2026-12-16,ok,yahoo,2026-12-16T15:34:09Z
+trade-republic:Physical Gold USD (Acc),Physical Gold USD (Acc),etf,66.3,EUR,2026-12-16,ok,yahoo,2026-12-16T15:34:09Z
+trade-republic:Physical Silver,Physical Silver,etf,40.04,USD,2026-12-16,ok,yahoo,2026-12-16T15:34:09Z
+trade-republic:Space Innovators USD (Acc),Space Innovators USD (Acc),etf,63.41,EUR,2026-12-16,ok,yahoo,2026-12-16T15:34:09Z
+trade-republic:Uranium And Nuclear Technologies USD (Acc),Uranium And Nuclear Technologies USD (Acc),etf,34.83,EUR,2026-12-16,ok,yahoo,2026-12-16T15:34:09Z
