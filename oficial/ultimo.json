@@ -458,7 +458,7 @@
   },
   "myinvestor-cobas:ES0146309002": {
    "decimales_de": "yahoo",
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-11",
    "fuente_elegida": "ft",
    "lecturas": [
@@ -492,7 +492,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
+   "motivo": "decimales de yahoo (mismo VL); el dato tiene 3 dias de atraso",
    "precio": 218.15370178222656,
    "precio_ft": 218.15,
    "precios_json_eur": 218.15370178222656,
@@ -567,7 +567,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL); el dato tiene 3 dias de atraso",
+   "motivo": "decimales de yahoo (mismo VL); el dato tiene 4 dias de atraso",
    "precio": 30.647159576416016,
    "precio_ft": 30.65,
    "precios_json_eur": 30.647159576416016,
@@ -726,7 +726,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "el dato tiene 3 dias de atraso",
+   "motivo": "el dato tiene 4 dias de atraso",
    "precio": 19.64137077331543,
    "precios_json_eur": 19.64137077331543,
    "tipo": "plan"
@@ -886,11 +886,11 @@
    "tipo": "etf"
   }
  },
- "fecha": "2026-12-15",
- "hasta": "2026-12-15T16:53:36Z",
+ "fecha": "2026-12-16",
+ "hasta": "2026-12-16T00:38:48Z",
  "resumen": {
-  "dudoso": 11,
-  "ok": 21
+  "dudoso": 12,
+  "ok": 20
  },
  "version": 1
 }
