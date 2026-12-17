@@ -473,10 +473,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-15",
+     "fecha_dato": "2026-12-16",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": 216.48
+     "precio": 215.61
     },
     {
      "estado": "ok",
@@ -550,10 +550,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-14",
+     "fecha_dato": "2026-12-15",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": 30.64
+     "precio": 30.28
     },
     {
      "estado": "ok",
@@ -899,7 +899,7 @@
   }
  },
  "fecha": "2026-12-17",
- "hasta": "2026-12-17T23:17:50Z",
+ "hasta": "2026-12-17T23:51:34Z",
  "resumen": {
   "dudoso": 3,
   "ok": 29
