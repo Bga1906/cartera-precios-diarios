@@ -3,7 +3,7 @@
 Generado automáticamente por `fuentes_vl/comparar_fuentes.py` (GitHub Actions, 09:15 y 22:40 aprox.).
 Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del dato. Retraso = días hábiles que una fuente va por detrás de la más al día para ese mismo fondo o índice.
 
-## Última captura: 2026-12-18 23:07
+## Última captura: 2026-12-19 00:51
 
 | Tipo | Instrumento | Fuente | Precio | Fecha del dato | Desfase (háb.) | Retraso vs mejor | Estado |
 |---|---|---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 | indice | msci-em-nr-eur-alt | Yahoo | 713.19 | 2026-12-18 | 0 | 0 | OK |
 | indice | msci-europe-nr-eur | Yahoo | 447.9 | 2026-12-18 | 0 | 0 | OK |
 | indice | msci-china-nr-eur | Yahoo | 459.95 | 2026-12-18 | 0 | 0 | OK |
-| indice | dj-global-technology | Yahoo | 4735.48 | 2026-12-18 | 0 | 0 | OK |
+| indice | dj-global-technology | Yahoo | 4736.36 | 2026-12-18 | 0 | 0 | OK |
 
 ## Avisos
 
@@ -54,11 +54,11 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 
 | Tipo | Fuente | Capturas | Con dato | Desfase medio (háb.) | Retraso medio vs mejor | Veces la más al día |
 |---|---|---|---|---|---|---|
-| fondo | FT | 584 | 100% | 1.8 | 0.0 | 577 |
-| fondo | Renta 4 | 73 | 100% | 2.2 | 0.6 | 28 |
-| fondo | Yahoo | 584 | 100% | 1.9 | 0.2 | 499 |
-| fondo | gestora | 219 | 100% | 2.4 | 0.3 | 179 |
-| fondo | quefondos | 511 | 100% | 2.7 | 0.9 | 210 |
-| indice | Yahoo | 511 | 100% | 0.2 | 0.0 | 511 |
-| plan | Yahoo | 73 | 100% | 2.0 | 0.0 | 73 |
-| plan | quefondos | 73 | 100% | 3.1 | 1.1 | 25 |
+| fondo | FT | 552 | 100% | 1.7 | 0.0 | 545 |
+| fondo | Renta 4 | 69 | 100% | 2.1 | 0.6 | 29 |
+| fondo | Yahoo | 552 | 100% | 1.8 | 0.1 | 485 |
+| fondo | gestora | 207 | 100% | 2.3 | 0.3 | 169 |
+| fondo | quefondos | 483 | 100% | 2.7 | 0.9 | 194 |
+| indice | Yahoo | 483 | 100% | 0.2 | 0.0 | 483 |
+| plan | Yahoo | 69 | 100% | 2.0 | 0.0 | 69 |
+| plan | quefondos | 69 | 100% | 3.0 | 1.0 | 26 |
