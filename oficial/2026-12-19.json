@@ -2,7 +2,7 @@
  "activos": {
   "bitcoin:btc": {
    "estado_precio": "ok",
-   "fecha_dato": "2026-12-18",
+   "fecha_dato": "2026-12-19",
    "fuente_elegida": "yahoo",
    "lecturas": [
     {
@@ -14,16 +14,16 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-18",
+     "fecha_dato": "2026-12-19",
      "fuente": "yahoo",
      "moneda": "EUR",
-     "precio": 42797.09
+     "precio": 44174.64
     }
    ],
    "moneda": "EUR",
    "motivo": "primera fuente al dia",
-   "precio": 42797.09,
-   "precios_json_eur": 42797.09,
+   "precio": 44174.64,
+   "precios_json_eur": 44153.03,
    "tipo": "cripto"
   },
   "mexem:AMZN": {
@@ -225,13 +225,13 @@
      "fecha_dato": "2026-12-18",
      "fuente": "yahoo",
      "moneda": "USD",
-     "precio": 2.38
+     "precio": 2.37
     }
    ],
    "moneda": "USD",
    "motivo": "primera fuente al dia",
-   "precio": 2.38,
-   "precios_json_eur": 2.223467862481315,
+   "precio": 2.37,
+   "precios_json_eur": 2.2141255605381165,
    "tipo": "accion"
   },
   "mexem:META": {
@@ -743,12 +743,12 @@
   },
   "oro-fisico:joyeria": {
    "estado_precio": "ok",
-   "fecha_dato": "2026-12-18",
+   "fecha_dato": "2026-12-19",
    "fuente_elegida": "gold-api",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-18",
+     "fecha_dato": "2026-12-19",
      "fuente": "gold-api",
      "moneda": "USD",
      "precio": 3657.75
@@ -758,7 +758,7 @@
      "fecha_dato": "2026-12-18",
      "fuente": "yahoo",
      "moneda": "USD",
-     "precio": 3675.1
+     "precio": 3677.9
     }
    ],
    "moneda": "USD",
@@ -897,7 +897,7 @@
   }
  },
  "fecha": "2026-12-19",
- "hasta": "2026-12-19T13:13:34Z",
+ "hasta": "2026-12-19T22:43:24Z",
  "resumen": {
   "dudoso": 2,
   "ok": 30
