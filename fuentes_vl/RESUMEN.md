@@ -3,7 +3,7 @@
 Generado automáticamente por `fuentes_vl/comparar_fuentes.py` (GitHub Actions, 09:15 y 22:40 aprox.).
 Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del dato. Retraso = días hábiles que una fuente va por detrás de la más al día para ese mismo fondo o índice.
 
-## Última captura: 2026-12-20 03:00
+## Última captura: 2026-12-20 14:16
 
 | Tipo | Instrumento | Fuente | Precio | Fecha del dato | Desfase (háb.) | Retraso vs mejor | Estado |
 |---|---|---|---|---|---|---|---|
@@ -36,13 +36,13 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 | fondo | cobas-seleccion | gestora | 292.353 | 2026-12-17 | 1 | 0 | OK (gestora) |
 | plan | plan-myinvestor-indexado-global | Yahoo | 19.2287 | 2026-12-16 | 2 | 0 | OK |
 | plan | plan-myinvestor-indexado-global | quefondos | 19.2287 | 2026-12-16 | 2 | 0 | OK |
-| indice | msci-world-nr-usd | Yahoo | 15128.9 | 2026-12-19 | 0 | 0 | OK |
-| indice | msci-acwi-nr-eur | Yahoo | 521.97 | 2026-12-19 | 0 | 0 | OK |
-| indice | msci-em-nr-eur | Yahoo | 713.19 | 2026-12-19 | 0 | 0 | OK |
-| indice | msci-em-nr-eur-alt | Yahoo | 713.19 | 2026-12-19 | 0 | 0 | OK |
-| indice | msci-europe-nr-eur | Yahoo | 447.9 | 2026-12-19 | 0 | 0 | OK |
-| indice | msci-china-nr-eur | Yahoo | 459.95 | 2026-12-19 | 0 | 0 | OK |
-| indice | dj-global-technology | Yahoo | 4736.36 | 2026-12-18 | 0 | 0 | OK |
+| indice | msci-world-nr-usd | Yahoo | 15128.9 | 2026-12-20 | 0 | 0 | OK |
+| indice | msci-acwi-nr-eur | Yahoo | 521.97 | 2026-12-20 | 0 | 0 | OK |
+| indice | msci-em-nr-eur | Yahoo | 713.19 | 2026-12-20 | 0 | 0 | OK |
+| indice | msci-em-nr-eur-alt | Yahoo | 713.19 | 2026-12-20 | 0 | 0 | OK |
+| indice | msci-europe-nr-eur | Yahoo | 447.9 | 2026-12-20 | 0 | 0 | OK |
+| indice | msci-china-nr-eur | Yahoo | 459.95 | 2026-12-20 | 0 | 0 | OK |
+| indice | dj-global-technology | Yahoo | 4735.39 | 2026-12-20 | 0 | 0 | OK |
 
 ## Avisos
 
@@ -52,11 +52,11 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 
 | Tipo | Fuente | Capturas | Con dato | Desfase medio (háb.) | Retraso medio vs mejor | Veces la más al día |
 |---|---|---|---|---|---|---|
-| fondo | FT | 568 | 100% | 1.7 | 0.0 | 561 |
-| fondo | Renta 4 | 71 | 100% | 2.1 | 0.5 | 35 |
-| fondo | Yahoo | 568 | 100% | 1.8 | 0.1 | 501 |
-| fondo | gestora | 213 | 100% | 2.3 | 0.2 | 179 |
-| fondo | quefondos | 497 | 100% | 2.7 | 0.9 | 186 |
-| indice | Yahoo | 497 | 100% | 0.2 | 0.0 | 497 |
-| plan | Yahoo | 71 | 100% | 2.1 | 0.0 | 71 |
-| plan | quefondos | 71 | 100% | 3.0 | 0.9 | 32 |
+| fondo | FT | 576 | 100% | 1.7 | 0.0 | 569 |
+| fondo | Renta 4 | 72 | 100% | 2.0 | 0.5 | 36 |
+| fondo | Yahoo | 576 | 100% | 1.8 | 0.1 | 509 |
+| fondo | gestora | 216 | 100% | 2.2 | 0.2 | 182 |
+| fondo | quefondos | 504 | 100% | 2.7 | 0.9 | 187 |
+| indice | Yahoo | 504 | 100% | 0.2 | 0.0 | 504 |
+| plan | Yahoo | 72 | 100% | 2.1 | 0.0 | 72 |
+| plan | quefondos | 72 | 100% | 3.0 | 0.9 | 33 |
