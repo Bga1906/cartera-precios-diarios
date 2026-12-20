@@ -536,7 +536,6 @@
    "tipo": "fondo"
   },
   "myinvestor-cobas:ES0173311103": {
-   "decimales_de": "yahoo",
    "estado_precio": "ok",
    "fecha_dato": "2026-12-16",
    "fuente_elegida": "ft",
@@ -563,17 +562,16 @@
      "precio": 30.27641
     },
     {
-     "estado": "ok",
-     "fecha_dato": "2026-12-16",
+     "estado": "HTTP 401",
+     "fecha_dato": null,
      "fuente": "yahoo",
      "moneda": "EUR",
-     "precio": 30.336509704589844
+     "precio": null
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
-   "precio": 30.336509704589844,
-   "precio_ft": 30.34,
+   "motivo": "primera fuente al dia",
+   "precio": 30.34,
    "precios_json_eur": 30.336509704589844,
    "tipo": "fondo"
   },
@@ -897,7 +895,7 @@
   }
  },
  "fecha": "2026-12-20",
- "hasta": "2026-12-20T23:00:16Z",
+ "hasta": "2026-12-20T23:48:48Z",
  "resumen": {
   "dudoso": 3,
   "ok": 29
