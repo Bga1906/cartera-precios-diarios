@@ -10,7 +10,7 @@
      "fecha_dato": "2026-12-20",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 43982.01161
+     "precio": 43522.20919
     },
     {
      "estado": "ok",
@@ -897,7 +897,7 @@
   }
  },
  "fecha": "2026-12-20",
- "hasta": "2026-12-20T10:20:08Z",
+ "hasta": "2026-12-20T12:45:36Z",
  "resumen": {
   "dudoso": 2,
   "ok": 30
