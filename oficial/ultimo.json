@@ -417,17 +417,16 @@
    "tipo": "accion"
   },
   "myinvestor-cobas:ES0124037013": {
-   "decimales_de": "yahoo",
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-17",
+   "estado_precio": "ok",
+   "fecha_dato": "2026-12-18",
    "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-17",
+     "fecha_dato": "2026-12-18",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 292.35
+     "precio": 295.51
     },
     {
      "estado": "ok",
@@ -452,9 +451,8 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "ninguna fuente de la jerarquia esta al dia; decimales de yahoo (mismo VL)",
-   "precio": 292.3534851074219,
-   "precio_ft": 292.35,
+   "motivo": "primera fuente al dia",
+   "precio": 295.51,
    "precios_json_eur": 292.3534851074219,
    "tipo": "fondo"
   },
@@ -885,10 +883,10 @@
   }
  },
  "fecha": "2026-12-21",
- "hasta": "2026-12-21T16:51:23Z",
+ "hasta": "2026-12-21T21:09:12Z",
  "resumen": {
-  "dudoso": 2,
-  "ok": 30
+  "dudoso": 1,
+  "ok": 31
  },
  "version": 1
 }
