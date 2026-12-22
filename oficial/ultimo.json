@@ -417,6 +417,7 @@
    "tipo": "accion"
   },
   "myinvestor-cobas:ES0124037013": {
+   "decimales_de": "quefondos",
    "estado_precio": "ok",
    "fecha_dato": "2026-12-18",
    "fuente_elegida": "ft",
@@ -437,10 +438,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-16",
+     "fecha_dato": "2026-12-18",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 290.69936
+     "precio": 295.50511
     },
     {
      "estado": "ok",
@@ -451,8 +452,9 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
-   "precio": 295.51,
+   "motivo": "decimales de quefondos (mismo VL)",
+   "precio": 295.50511,
+   "precio_ft": 295.51,
    "precios_json_eur": 292.3534851074219,
    "tipo": "fondo"
   },
@@ -642,10 +644,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-17",
+     "fecha_dato": "2026-12-18",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 35.48
+     "precio": 35.91
     },
     {
      "estado": "ok",
@@ -883,7 +885,7 @@
   }
  },
  "fecha": "2026-12-22",
- "hasta": "2026-12-22T03:27:58Z",
+ "hasta": "2026-12-22T03:59:46Z",
  "resumen": {
   "dudoso": 4,
   "ok": 28
