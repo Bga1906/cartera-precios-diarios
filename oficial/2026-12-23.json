@@ -10,7 +10,7 @@
      "fecha_dato": "2026-12-23",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 43947.85095
+     "precio": 44055.43992
     },
     {
      "estado": "ok",
@@ -21,7 +21,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "google_finance difiere 1.59 % con la misma fecha",
+   "motivo": "google_finance difiere 1.35 % con la misma fecha",
    "precio": 44660.01,
    "precios_json_eur": 44660.01,
    "tipo": "cripto"
@@ -59,10 +59,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 5.1
+     "precio": 5.39
     },
     {
      "estado": "ok",
@@ -111,10 +111,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 8.8
+     "precio": 8.95
     },
     {
      "estado": "ok",
@@ -189,10 +189,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 69.98
+     "precio": 70.44
     },
     {
      "estado": "ok",
@@ -293,7 +293,7 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "google_finance",
      "moneda": "EUR",
      "precio": 0.97
@@ -319,10 +319,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 4.02
+     "precio": 4.01
     },
     {
      "estado": "ok",
@@ -397,10 +397,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 34.8
+     "precio": 35.22
     },
     {
      "estado": "ok",
@@ -774,10 +774,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 46.72
+     "precio": 47.29
     },
     {
      "estado": "ok",
@@ -857,10 +857,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 72.9
+     "precio": 73.0
     },
     {
      "estado": "ok",
@@ -897,7 +897,7 @@
   }
  },
  "fecha": "2026-12-23",
- "hasta": "2026-12-23T11:45:05Z",
+ "hasta": "2026-12-23T14:12:59Z",
  "resumen": {
   "dudoso": 2,
   "ok": 30

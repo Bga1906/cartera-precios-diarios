@@ -1,25 +1,25 @@
 {
- "generado_en": "2026-12-23T11:45:05Z",
+ "generado_en": "2026-12-23T14:12:59Z",
  "ventana_dias": 3,
  "origenes": {
   "github": {
    "ultima_captura_utc": "2026-12-23T03:26:00Z",
-   "lineas": 750
+   "lineas": 714
   },
   "google": {
-   "ultima_captura_utc": "2026-12-23T02:46:26Z",
+   "ultima_captura_utc": "2026-12-23T14:12:26Z",
    "lineas": 126
   }
  },
  "fuentes": {
   "github/ft": {
    "ultima_captura_utc": "2026-12-23T03:26:00Z",
-   "ok": 112,
+   "ok": 104,
    "fallos": 0
   },
   "github/gestora": {
    "ultima_captura_utc": "2026-12-23T03:26:00Z",
-   "ok": 42,
+   "ok": 39,
    "fallos": 0
   },
   "github/gold-api": {
@@ -29,21 +29,21 @@
   },
   "github/quefondos": {
    "ultima_captura_utc": "2026-12-23T03:26:00Z",
-   "ok": 112,
+   "ok": 104,
    "fallos": 0
   },
   "github/renta4": {
    "ultima_captura_utc": "2026-12-23T03:26:00Z",
-   "ok": 14,
+   "ok": 13,
    "fallos": 0
   },
   "github/yahoo": {
    "ultima_captura_utc": "2026-12-23T03:26:00Z",
-   "ok": 466,
+   "ok": 450,
    "fallos": 1
   },
   "google/google_finance": {
-   "ultima_captura_utc": "2026-12-23T02:46:26Z",
+   "ultima_captura_utc": "2026-12-23T14:12:26Z",
    "ok": 126,
    "fallos": 0
   }
