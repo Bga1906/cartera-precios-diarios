@@ -3923,3 +3923,39 @@ captura,hora,tipo,id,codigo,fuente,precio,fecha_dato,desfase_naturales,desfase_h
 2026-12-23,15:51,indice,msci-europe-nr-eur,^990500-EUR-NETR,Yahoo,458.1499938964844,2026-12-23,0,0,0,OK
 2026-12-23,15:51,indice,msci-china-nr-eur,^302400-EUR-NETR,Yahoo,470.0299987792969,2026-12-23,0,0,0,OK
 2026-12-23,15:51,indice,dj-global-technology,^W1TEC,Yahoo,4705.330078125,2026-12-23,0,0,0,OK
+2026-12-23,20:05,fondo,ishares-developed-world,IE000ZYRH0Q7,Yahoo,12.531000137329102,2026-12-21,2,2,1,OK
+2026-12-23,20:05,fondo,ishares-developed-world,IE000ZYRH0Q7,FT,12.51,2026-12-22,1,1,0,OK (2 decimales)
+2026-12-23,20:05,fondo,ishares-developed-world,IE000ZYRH0Q7,quefondos,12.531,2026-12-21,2,2,1,OK
+2026-12-23,20:05,fondo,ishares-emerging-markets,IE000QAZP7L2,Yahoo,13.097999572753906,2026-12-21,2,2,1,OK
+2026-12-23,20:05,fondo,ishares-emerging-markets,IE000QAZP7L2,FT,12.9,2026-12-22,1,1,0,OK (2 decimales)
+2026-12-23,20:05,fondo,horos-value-internacional,ES0146309002,Yahoo,221.81871032714844,2026-12-21,2,2,1,OK
+2026-12-23,20:05,fondo,horos-value-internacional,ES0146309002,FT,223.87,2026-12-22,1,1,0,OK (2 decimales)
+2026-12-23,20:05,fondo,horos-value-internacional,ES0146309002,quefondos,221.818714,2026-12-21,2,2,1,OK
+2026-12-23,20:05,fondo,horos-value-internacional,ES0146309002,gestora,223.87,2026-12-22,1,1,0,OK (gestora)
+2026-12-23,20:05,fondo,myinvestor-value,ES0165243025,Yahoo,1.2865500450134277,2026-12-21,2,2,1,OK
+2026-12-23,20:05,fondo,myinvestor-value,ES0165243025,FT,1.29,2026-12-22,1,1,0,OK (2 decimales)
+2026-12-23,20:05,fondo,myinvestor-value,ES0165243025,quefondos,1.286549,2026-12-21,2,2,1,OK
+2026-12-23,20:05,fondo,numantia,ES0173311103,Yahoo,31.215179443359375,2026-12-18,5,3,1,OK
+2026-12-23,20:05,fondo,numantia,ES0173311103,FT,31.4,2026-12-21,2,2,0,OK (2 decimales)
+2026-12-23,20:05,fondo,numantia,ES0173311103,quefondos,31.21518,2026-12-18,5,3,1,OK
+2026-12-23,20:05,fondo,numantia,ES0173311103,gestora,31.4,2026-12-21,2,2,0,OK (gestora)
+2026-12-23,20:05,fondo,polar-capital,IE00BM95B621,Yahoo,36.0,2026-12-21,2,2,1,OK
+2026-12-23,20:05,fondo,polar-capital,IE00BM95B621,FT,34.83,2026-12-22,1,1,0,OK (2 decimales)
+2026-12-23,20:05,fondo,polar-capital,IE00BM95B621,quefondos,36.0,2026-12-21,2,2,1,OK
+2026-12-23,20:05,fondo,pictet-china,LU0625737910,Yahoo,123.87999725341797,2026-12-21,2,2,1,OK
+2026-12-23,20:05,fondo,pictet-china,LU0625737910,FT,123.37,2026-12-22,1,1,0,OK (2 decimales)
+2026-12-23,20:05,fondo,pictet-china,LU0625737910,quefondos,122.8,2026-12-18,5,3,2,OK
+2026-12-23,20:05,fondo,pictet-china,LU0625737910,Renta 4,123.88,2026-12-21,2,2,1,OK (gestora)
+2026-12-23,20:05,fondo,cobas-seleccion,ES0124037013,Yahoo,298.2466735839844,2026-12-21,2,2,1,OK
+2026-12-23,20:05,fondo,cobas-seleccion,ES0124037013,FT,301.1,2026-12-22,1,1,0,OK (2 decimales)
+2026-12-23,20:05,fondo,cobas-seleccion,ES0124037013,quefondos,298.246658,2026-12-21,2,2,1,OK
+2026-12-23,20:05,fondo,cobas-seleccion,ES0124037013,gestora,301.103495,2026-12-22,1,1,0,OK (gestora)
+2026-12-23,20:05,plan,plan-myinvestor-indexado-global,N5396,Yahoo,20.181549072265625,2026-12-21,2,2,0,OK
+2026-12-23,20:05,plan,plan-myinvestor-indexado-global,N5396,quefondos,20.11529,2026-12-18,5,3,1,OK
+2026-12-23,20:05,indice,msci-world-nr-usd,^990100-USD-NETR,Yahoo,15298.9404296875,2026-12-23,0,0,0,OK
+2026-12-23,20:05,indice,msci-acwi-nr-eur,^892400-EUR-NETR,Yahoo,527.239990234375,2026-12-23,0,0,0,OK
+2026-12-23,20:05,indice,msci-em-nr-eur,^891800-EUR-NETR,Yahoo,711.5399780273438,2026-12-23,0,0,0,OK
+2026-12-23,20:05,indice,msci-em-nr-eur-alt,^701291-EUR-NETR,Yahoo,711.5,2026-12-23,0,0,0,OK
+2026-12-23,20:05,indice,msci-europe-nr-eur,^990500-EUR-NETR,Yahoo,457.29998779296875,2026-12-23,0,0,0,OK
+2026-12-23,20:05,indice,msci-china-nr-eur,^302400-EUR-NETR,Yahoo,469.6600036621094,2026-12-23,0,0,0,OK
+2026-12-23,20:05,indice,dj-global-technology,^W1TEC,Yahoo,4718.10986328125,2026-12-23,0,0,0,OK

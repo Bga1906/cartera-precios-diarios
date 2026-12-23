@@ -6672,3 +6672,39 @@ captura_utc,origen,id,fuente,ticker,precio,moneda,fecha_dato,estado,detalle
 2026-12-23T14:51:00Z,github,benchmark:msci-europe-nr-eur,yahoo,^990500-EUR-NETR,458.1499938964844,,2026-12-23,ok,
 2026-12-23T14:51:00Z,github,benchmark:msci-china-nr-eur,yahoo,^302400-EUR-NETR,470.0299987792969,,2026-12-23,ok,
 2026-12-23T14:51:00Z,github,benchmark:dj-global-technology,yahoo,^W1TEC,4705.330078125,,2026-12-23,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:IE000ZYRH0Q7,yahoo,IE000ZYRH0Q7,12.531000137329102,EUR,2026-12-21,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:IE000ZYRH0Q7,ft,IE000ZYRH0Q7,12.51,EUR,2026-12-22,ok,"{""estado_fuente"":""OK (2 decimales)""}"
+2026-12-23T19:05:00Z,github,myinvestor-cobas:IE000ZYRH0Q7,quefondos,IE000ZYRH0Q7,12.531,EUR,2026-12-21,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:IE000QAZP7L2,yahoo,IE000QAZP7L2,13.097999572753906,EUR,2026-12-21,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:IE000QAZP7L2,ft,IE000QAZP7L2,12.9,EUR,2026-12-22,ok,"{""estado_fuente"":""OK (2 decimales)""}"
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0146309002,yahoo,ES0146309002,221.81871032714844,EUR,2026-12-21,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0146309002,ft,ES0146309002,223.87,EUR,2026-12-22,ok,"{""estado_fuente"":""OK (2 decimales)""}"
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0146309002,quefondos,ES0146309002,221.818714,EUR,2026-12-21,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0146309002,gestora,ES0146309002,223.87,EUR,2026-12-22,ok,"{""estado_fuente"":""OK (gestora)""}"
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0165243025,yahoo,ES0165243025,1.2865500450134277,EUR,2026-12-21,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0165243025,ft,ES0165243025,1.29,EUR,2026-12-22,ok,"{""estado_fuente"":""OK (2 decimales)""}"
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0165243025,quefondos,ES0165243025,1.286549,EUR,2026-12-21,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0173311103,yahoo,ES0173311103,31.215179443359375,EUR,2026-12-18,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0173311103,ft,ES0173311103,31.4,EUR,2026-12-21,ok,"{""estado_fuente"":""OK (2 decimales)""}"
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0173311103,quefondos,ES0173311103,31.21518,EUR,2026-12-18,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0173311103,gestora,ES0173311103,31.4,EUR,2026-12-21,ok,"{""estado_fuente"":""OK (gestora)""}"
+2026-12-23T19:05:00Z,github,myinvestor-cobas:IE00BM95B621,yahoo,IE00BM95B621,36.0,EUR,2026-12-21,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:IE00BM95B621,ft,IE00BM95B621,34.83,EUR,2026-12-22,ok,"{""estado_fuente"":""OK (2 decimales)""}"
+2026-12-23T19:05:00Z,github,myinvestor-cobas:IE00BM95B621,quefondos,IE00BM95B621,36.0,EUR,2026-12-21,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:LU0625737910,yahoo,LU0625737910,123.87999725341797,EUR,2026-12-21,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:LU0625737910,ft,LU0625737910,123.37,EUR,2026-12-22,ok,"{""estado_fuente"":""OK (2 decimales)""}"
+2026-12-23T19:05:00Z,github,myinvestor-cobas:LU0625737910,quefondos,LU0625737910,122.8,EUR,2026-12-18,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:LU0625737910,renta4,LU0625737910,123.88,EUR,2026-12-21,ok,"{""estado_fuente"":""OK (gestora)""}"
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0124037013,yahoo,ES0124037013,298.2466735839844,EUR,2026-12-21,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0124037013,ft,ES0124037013,301.1,EUR,2026-12-22,ok,"{""estado_fuente"":""OK (2 decimales)""}"
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0124037013,quefondos,ES0124037013,298.246658,EUR,2026-12-21,ok,
+2026-12-23T19:05:00Z,github,myinvestor-cobas:ES0124037013,gestora,ES0124037013,301.103495,EUR,2026-12-22,ok,"{""estado_fuente"":""OK (gestora)""}"
+2026-12-23T19:05:00Z,github,myinvestor:plan-pensiones,yahoo,N5396,20.181549072265625,EUR,2026-12-21,ok,
+2026-12-23T19:05:00Z,github,myinvestor:plan-pensiones,quefondos,N5396,20.11529,EUR,2026-12-18,ok,
+2026-12-23T19:05:00Z,github,benchmark:msci-world-nr-usd,yahoo,^990100-USD-NETR,15298.9404296875,,2026-12-23,ok,
+2026-12-23T19:05:00Z,github,benchmark:msci-acwi-nr-eur,yahoo,^892400-EUR-NETR,527.239990234375,,2026-12-23,ok,
+2026-12-23T19:05:00Z,github,benchmark:msci-em-nr-eur,yahoo,^891800-EUR-NETR,711.5399780273438,,2026-12-23,ok,
+2026-12-23T19:05:00Z,github,benchmark:msci-em-nr-eur-alt,yahoo,^701291-EUR-NETR,711.5,,2026-12-23,ok,
+2026-12-23T19:05:00Z,github,benchmark:msci-europe-nr-eur,yahoo,^990500-EUR-NETR,457.29998779296875,,2026-12-23,ok,
+2026-12-23T19:05:00Z,github,benchmark:msci-china-nr-eur,yahoo,^302400-EUR-NETR,469.6600036621094,,2026-12-23,ok,
+2026-12-23T19:05:00Z,github,benchmark:dj-global-technology,yahoo,^W1TEC,4718.10986328125,,2026-12-23,ok,
