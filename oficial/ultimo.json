@@ -10,7 +10,7 @@
      "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 44145.8362
+     "precio": 45241.86069
     },
     {
      "estado": "ok",
@@ -59,10 +59,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 5.5
+     "precio": 5.8
     },
     {
      "estado": "ok",
@@ -189,10 +189,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 70.84
+     "precio": 71.28
     },
     {
      "estado": "ok",
@@ -293,10 +293,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 1.0
+     "precio": 1.03
     },
     {
      "estado": "ok",
@@ -319,10 +319,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 4.01
+     "precio": 3.98
     },
     {
      "estado": "ok",
@@ -397,10 +397,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 36.02
+     "precio": 35.98
     },
     {
      "estado": "ok",
@@ -776,10 +776,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 47.19
+     "precio": 47.57
     },
     {
      "estado": "ok",
@@ -859,10 +859,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 73.05
+     "precio": 72.86
     },
     {
      "estado": "ok",
@@ -899,7 +899,7 @@
   }
  },
  "fecha": "2026-12-24",
- "hasta": "2026-12-24T11:50:34Z",
+ "hasta": "2026-12-24T14:14:49Z",
  "resumen": {
   "dudoso": 3,
   "ok": 29
