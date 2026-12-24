@@ -418,7 +418,7 @@
   },
   "myinvestor-cobas:ES0124037013": {
    "decimales_de": "yahoo",
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-22",
    "fuente_elegida": "ft",
    "lecturas": [
@@ -431,17 +431,17 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": 301.103495
+     "precio": 303.469909
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-21",
+     "fecha_dato": "2026-12-22",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 298.246658
+     "precio": 301.103495
     },
     {
      "estado": "ok",
@@ -452,7 +452,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
+   "motivo": "ninguna fuente de la jerarquia esta al dia; decimales de yahoo (mismo VL)",
    "precio": 301.1034851074219,
    "precio_ft": 301.1,
    "precios_json_eur": 301.1034851074219,
@@ -480,10 +480,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-21",
+     "fecha_dato": "2026-12-22",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 221.818714
+     "precio": 223.868919
     },
     {
      "estado": "ok",
@@ -501,24 +501,23 @@
    "tipo": "fondo"
   },
   "myinvestor-cobas:ES0165243025": {
-   "decimales_de": "yahoo",
    "estado_precio": "ok",
-   "fecha_dato": "2026-12-22",
+   "fecha_dato": "2026-12-23",
    "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 1.29
+     "precio": 1.31
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-21",
+     "fecha_dato": "2026-12-22",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 1.286549
+     "precio": 1.294603
     },
     {
      "estado": "ok",
@@ -529,9 +528,8 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
-   "precio": 1.294600009918213,
-   "precio_ft": 1.29,
+   "motivo": "primera fuente al dia",
+   "precio": 1.31,
    "precios_json_eur": 1.294600009918213,
    "tipo": "fondo"
   },
@@ -557,10 +555,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-18",
+     "fecha_dato": "2026-12-21",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 31.21518
+     "precio": 31.39826
     },
     {
      "estado": "ok",
@@ -578,17 +576,16 @@
    "tipo": "fondo"
   },
   "myinvestor-cobas:IE000QAZP7L2": {
-   "decimales_de": "yahoo",
    "estado_precio": "ok",
-   "fecha_dato": "2026-12-22",
+   "fecha_dato": "2026-12-23",
    "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 12.9
+     "precio": 12.87
     },
     {
      "estado": "ok",
@@ -599,31 +596,29 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
-   "precio": 12.897000312805176,
-   "precio_ft": 12.9,
+   "motivo": "primera fuente al dia",
+   "precio": 12.87,
    "precios_json_eur": 12.897000312805176,
    "tipo": "fondo"
   },
   "myinvestor-cobas:IE000ZYRH0Q7": {
-   "decimales_de": "yahoo",
    "estado_precio": "ok",
-   "fecha_dato": "2026-12-22",
+   "fecha_dato": "2026-12-23",
    "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 12.51
+     "precio": 12.64
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-21",
+     "fecha_dato": "2026-12-22",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 12.531
+     "precio": 12.512
     },
     {
      "estado": "ok",
@@ -634,31 +629,29 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
-   "precio": 12.51200008392334,
-   "precio_ft": 12.51,
+   "motivo": "primera fuente al dia",
+   "precio": 12.64,
    "precios_json_eur": 12.51200008392334,
    "tipo": "fondo"
   },
   "myinvestor-cobas:IE00BM95B621": {
-   "decimales_de": "yahoo",
    "estado_precio": "ok",
-   "fecha_dato": "2026-12-22",
+   "fecha_dato": "2026-12-23",
    "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 34.83
+     "precio": 35.27
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-21",
+     "fecha_dato": "2026-12-22",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 36.0
+     "precio": 34.83
     },
     {
      "estado": "ok",
@@ -669,31 +662,29 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
-   "precio": 34.83000183105469,
-   "precio_ft": 34.83,
+   "motivo": "primera fuente al dia",
+   "precio": 35.27,
    "precios_json_eur": 34.83000183105469,
    "tipo": "fondo"
   },
   "myinvestor-cobas:LU0625737910": {
-   "decimales_de": "yahoo",
    "estado_precio": "ok",
-   "fecha_dato": "2026-12-22",
+   "fecha_dato": "2026-12-23",
    "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 123.37
+     "precio": 125.41
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-18",
+     "fecha_dato": "2026-12-21",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 122.8
+     "precio": 123.88
     },
     {
      "estado": "ok",
@@ -711,9 +702,8 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
-   "precio": 123.37000274658203,
-   "precio_ft": 123.37,
+   "motivo": "primera fuente al dia",
+   "precio": 125.41,
    "precios_json_eur": 123.37000274658203,
    "tipo": "fondo"
   },
@@ -724,10 +714,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-18",
+     "fecha_dato": "2026-12-22",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 20.11529
+     "precio": 20.107
     },
     {
      "estado": "ok",
@@ -899,10 +889,10 @@
   }
  },
  "fecha": "2026-12-24",
- "hasta": "2026-12-24T14:14:49Z",
+ "hasta": "2026-12-24T14:50:12Z",
  "resumen": {
-  "dudoso": 3,
-  "ok": 29
+  "dudoso": 4,
+  "ok": 28
  },
  "version": 1
 }
