@@ -3,7 +3,7 @@
 Generado automáticamente por `fuentes_vl/comparar_fuentes.py` (GitHub Actions, 09:15 y 22:40 aprox.).
 Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del dato. Retraso = días hábiles que una fuente va por detrás de la más al día para ese mismo fondo o índice.
 
-## Última captura: 2026-12-25 02:56
+## Última captura: 2026-12-25 04:14
 
 | Tipo | Instrumento | Fuente | Precio | Fecha del dato | Desfase (háb.) | Retraso vs mejor | Estado |
 |---|---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 | fondo | horos-value-internacional | Yahoo | 225.471 | 2026-12-23 | 2 | 0 | OK |
 | fondo | horos-value-internacional | FT | 225.47 | 2026-12-23 | 2 | 0 | OK (2 decimales) |
 | fondo | horos-value-internacional | quefondos | 223.869 | 2026-12-22 | 3 | 1 | OK |
-| fondo | horos-value-internacional | gestora | 225.47 | 2026-12-23 | 2 | 0 | OK (gestora) |
+| fondo | horos-value-internacional | gestora | 223.87 | 2026-12-22 | 3 | 1 | OK (gestora) |
 | fondo | myinvestor-value | Yahoo | 1.3105 | 2026-12-23 | 2 | 0 | OK |
 | fondo | myinvestor-value | FT | 1.31 | 2026-12-23 | 2 | 0 | OK (2 decimales) |
 | fondo | myinvestor-value | quefondos | 1.2946 | 2026-12-22 | 3 | 1 | OK |
@@ -54,11 +54,11 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 
 | Tipo | Fuente | Capturas | Con dato | Desfase medio (háb.) | Retraso medio vs mejor | Veces la más al día |
 |---|---|---|---|---|---|---|
-| fondo | FT | 576 | 100% | 1.7 | 0.0 | 568 |
-| fondo | Renta 4 | 72 | 100% | 1.9 | 0.3 | 47 |
-| fondo | Yahoo | 576 | 100% | 1.9 | 0.3 | 432 |
-| fondo | gestora | 216 | 100% | 2.0 | 0.1 | 187 |
-| fondo | quefondos | 504 | 100% | 2.7 | 1.0 | 123 |
-| indice | Yahoo | 504 | 100% | 0.3 | 0.0 | 504 |
-| plan | Yahoo | 72 | 100% | 2.2 | 0.0 | 70 |
-| plan | quefondos | 72 | 100% | 2.8 | 0.6 | 47 |
+| fondo | FT | 584 | 100% | 1.7 | 0.0 | 576 |
+| fondo | Renta 4 | 73 | 100% | 1.9 | 0.3 | 48 |
+| fondo | Yahoo | 584 | 100% | 1.9 | 0.3 | 440 |
+| fondo | gestora | 219 | 100% | 2.0 | 0.1 | 189 |
+| fondo | quefondos | 511 | 100% | 2.7 | 1.0 | 123 |
+| indice | Yahoo | 511 | 100% | 0.3 | 0.0 | 511 |
+| plan | Yahoo | 73 | 100% | 2.2 | 0.0 | 71 |
+| plan | quefondos | 73 | 100% | 2.8 | 0.6 | 48 |
