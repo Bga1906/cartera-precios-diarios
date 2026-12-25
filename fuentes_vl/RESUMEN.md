@@ -3,7 +3,7 @@
 Generado automáticamente por `fuentes_vl/comparar_fuentes.py` (GitHub Actions, 09:15 y 22:40 aprox.).
 Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del dato. Retraso = días hábiles que una fuente va por detrás de la más al día para ese mismo fondo o índice.
 
-## Última captura: 2026-12-25 15:44
+## Última captura: 2026-12-25 19:47
 
 | Tipo | Instrumento | Fuente | Precio | Fecha del dato | Desfase (háb.) | Retraso vs mejor | Estado |
 |---|---|---|---|---|---|---|---|
@@ -36,12 +36,12 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 | fondo | cobas-seleccion | gestora | 303.47 | 2026-12-23 | 2 | 0 | OK (gestora) |
 | plan | plan-myinvestor-indexado-global | Yahoo | 20.107 | 2026-12-22 | 3 | 0 | OK |
 | plan | plan-myinvestor-indexado-global | quefondos | 20.107 | 2026-12-22 | 3 | 0 | OK |
-| indice | msci-world-nr-usd | Yahoo | 15427.4 | 2026-12-25 | 0 | 0 | OK |
-| indice | msci-acwi-nr-eur | Yahoo | 530.23 | 2026-12-25 | 0 | 0 | OK |
-| indice | msci-em-nr-eur | Yahoo | 715.33 | 2026-12-25 | 0 | 0 | OK |
-| indice | msci-em-nr-eur-alt | Yahoo | 715.33 | 2026-12-25 | 0 | 0 | OK |
+| indice | msci-world-nr-usd | Yahoo | 15423.7 | 2026-12-25 | 0 | 0 | OK |
+| indice | msci-acwi-nr-eur | Yahoo | 530.09 | 2026-12-25 | 0 | 0 | OK |
+| indice | msci-em-nr-eur | Yahoo | 715.09 | 2026-12-25 | 0 | 0 | OK |
+| indice | msci-em-nr-eur-alt | Yahoo | 715.09 | 2026-12-25 | 0 | 0 | OK |
 | indice | msci-europe-nr-eur | Yahoo | 458.4 | 2026-12-25 | 0 | 0 | OK |
-| indice | msci-china-nr-eur | Yahoo | 470.51 | 2026-12-25 | 0 | 0 | OK |
+| indice | msci-china-nr-eur | Yahoo | 469.86 | 2026-12-25 | 0 | 0 | OK |
 | indice | dj-global-technology | Yahoo | 4769.13 | 2026-12-25 | 0 | 0 | OK |
 
 ## Avisos
@@ -53,11 +53,11 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 
 | Tipo | Fuente | Capturas | Con dato | Desfase medio (háb.) | Retraso medio vs mejor | Veces la más al día |
 |---|---|---|---|---|---|---|
-| fondo | FT | 592 | 100% | 1.7 | 0.0 | 584 |
-| fondo | Renta 4 | 74 | 100% | 1.9 | 0.3 | 49 |
-| fondo | Yahoo | 592 | 100% | 1.9 | 0.3 | 448 |
-| fondo | gestora | 222 | 100% | 2.0 | 0.1 | 192 |
-| fondo | quefondos | 518 | 100% | 2.7 | 1.0 | 124 |
-| indice | Yahoo | 518 | 100% | 0.3 | 0.0 | 518 |
-| plan | Yahoo | 74 | 100% | 2.2 | 0.0 | 72 |
-| plan | quefondos | 74 | 100% | 2.8 | 0.6 | 49 |
+| fondo | FT | 600 | 100% | 1.7 | 0.0 | 592 |
+| fondo | Renta 4 | 75 | 100% | 1.9 | 0.3 | 50 |
+| fondo | Yahoo | 600 | 100% | 1.9 | 0.3 | 456 |
+| fondo | gestora | 225 | 100% | 2.0 | 0.1 | 195 |
+| fondo | quefondos | 525 | 100% | 2.7 | 1.0 | 125 |
+| indice | Yahoo | 525 | 100% | 0.3 | 0.0 | 525 |
+| plan | Yahoo | 75 | 100% | 2.3 | 0.0 | 73 |
+| plan | quefondos | 75 | 100% | 2.8 | 0.6 | 50 |
