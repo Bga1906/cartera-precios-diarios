@@ -105,7 +105,7 @@
    "tipo": "accion"
   },
   "mexem:E5S1": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-23",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -125,7 +125,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
+   "motivo": "el dato tiene 2 dias de atraso",
    "precio": 8.95,
    "precios_json_eur": 8.95,
    "tipo": "accion"
@@ -209,7 +209,7 @@
    "tipo": "accion"
   },
   "mexem:KRKNF": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-23",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -229,7 +229,7 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "primera fuente al dia",
+   "motivo": "el dato tiene 2 dias de atraso",
    "precio": 2.28,
    "precios_json_eur": 2.131837307152875,
    "tipo": "accion"
@@ -537,7 +537,7 @@
   },
   "myinvestor-cobas:ES0173311103": {
    "decimales_de": "yahoo",
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-22",
    "fuente_elegida": "ft",
    "lecturas": [
@@ -550,10 +550,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-21",
+     "fecha_dato": "2026-12-22",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": 31.4
+     "precio": 31.42
     },
     {
      "estado": "ok",
@@ -571,7 +571,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
+   "motivo": "decimales de yahoo (mismo VL); el dato tiene 3 dias de atraso",
    "precio": 31.420120239257812,
    "precio_ft": 31.42,
    "precios_json_eur": 31.420120239257812,
@@ -718,7 +718,7 @@
    "tipo": "fondo"
   },
   "myinvestor:plan-pensiones": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-22",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -738,7 +738,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
+   "motivo": "el dato tiene 3 dias de atraso",
    "precio": 20.107009887695312,
    "precios_json_eur": 20.107009887695312,
    "tipo": "plan"
@@ -770,7 +770,7 @@
    "tipo": "materia_prima"
   },
   "trade-republic:Copper Miners USD (Acc)": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-23",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -790,13 +790,13 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
+   "motivo": "el dato tiene 2 dias de atraso",
    "precio": 44.3,
    "precios_json_eur": 44.3,
    "tipo": "etf"
   },
   "trade-republic:FTSE All-World High Dividend Yield USD (Dist)": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-23",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -809,13 +809,13 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
+   "motivo": "el dato tiene 2 dias de atraso",
    "precio": 83.26,
    "precios_json_eur": 83.26,
    "tipo": "etf"
   },
   "trade-republic:Physical Gold USD (Acc)": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-23",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -828,7 +828,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
+   "motivo": "el dato tiene 2 dias de atraso",
    "precio": 65.185,
    "precios_json_eur": 65.185,
    "tipo": "etf"
@@ -853,7 +853,7 @@
    "tipo": "etf"
   },
   "trade-republic:Space Innovators USD (Acc)": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-23",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -873,13 +873,13 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
+   "motivo": "el dato tiene 2 dias de atraso",
    "precio": 68.43,
    "precios_json_eur": 68.43,
    "tipo": "etf"
   },
   "trade-republic:Uranium And Nuclear Technologies USD (Acc)": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-23",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -892,17 +892,17 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
+   "motivo": "el dato tiene 2 dias de atraso",
    "precio": 37.425,
    "precios_json_eur": 37.425,
    "tipo": "etf"
   }
  },
- "fecha": "2026-12-24",
- "hasta": "2026-12-24T23:52:37Z",
+ "fecha": "2026-12-25",
+ "hasta": "2026-12-25T00:39:59Z",
  "resumen": {
-  "dudoso": 1,
-  "ok": 31
+  "dudoso": 10,
+  "ok": 22
  },
  "version": 1
 }
