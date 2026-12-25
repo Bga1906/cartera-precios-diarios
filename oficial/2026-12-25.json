@@ -1,16 +1,16 @@
 {
  "activos": {
   "bitcoin:btc": {
-   "estado_precio": "dudoso",
+   "estado_precio": "ok",
    "fecha_dato": "2026-12-24",
    "fuente_elegida": "yahoo",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-25",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 45241.86069
+     "precio": 46252.5868
     },
     {
      "estado": "ok",
@@ -21,7 +21,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "google_finance difiere 1.80 % con la misma fecha",
+   "motivo": "primera fuente al dia",
    "precio": 46069.04,
    "precios_json_eur": 46069.04,
    "tipo": "cripto"
@@ -33,10 +33,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 273.24
+     "precio": 274.21
     },
     {
      "estado": "ok",
@@ -79,16 +79,16 @@
    "tipo": "accion"
   },
   "mexem:DMX": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-24",
    "fuente_elegida": "yahoo",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "CAD",
-     "precio": 0.25
+     "precio": 0.26
     },
     {
      "estado": "ok",
@@ -99,7 +99,7 @@
     }
    ],
    "moneda": "CAD",
-   "motivo": "primera fuente al dia",
+   "motivo": "google_finance difiere 1.96 % con la misma fecha",
    "precio": 0.255,
    "precios_json_eur": 0.1659940111964588,
    "tipo": "accion"
@@ -137,10 +137,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 20.16
+     "precio": 19.99
     },
     {
      "estado": "ok",
@@ -163,10 +163,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 289.42
+     "precio": 292.91
     },
     {
      "estado": "ok",
@@ -215,10 +215,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 2.28
+     "precio": 2.42
     },
     {
      "estado": "ok",
@@ -241,10 +241,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 730.22
+     "precio": 736.89
     },
     {
      "estado": "ok",
@@ -267,10 +267,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 40.08
+     "precio": 41.56
     },
     {
      "estado": "ok",
@@ -345,10 +345,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 207.83
+     "precio": 208.16
     },
     {
      "estado": "ok",
@@ -371,10 +371,10 @@
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 4.79
+     "precio": 4.78
     },
     {
      "estado": "ok",
@@ -899,7 +899,7 @@
   }
  },
  "fecha": "2026-12-25",
- "hasta": "2026-12-25T01:57:11Z",
+ "hasta": "2026-12-25T02:43:55Z",
  "resumen": {
   "dudoso": 10,
   "ok": 22
