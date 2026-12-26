@@ -34,6 +34,7 @@ RAIZ = HERE.parent
 CAPTURAS_DIR = HERE / "capturas"
 RESUMEN_PATH = HERE / "RESUMEN.md"
 ULTIMO_PATH = HERE / "ultimo_comparativa.json"
+SERIES_YAHOO_PATH = HERE / "series_yahoo.csv"  # 26/12/2026: dias recientes de la serie de Yahoo (para vl_historico.py)
 CATALOGO_PATH = RAIZ / "benchmarks_catalogo.json"
 
 ZONA = zoneinfo.ZoneInfo("Europe/Madrid")
@@ -72,6 +73,9 @@ def construir_fondos_y_planes(universo=None):
         item = {"id": v["id_comparador"], "codigo": v["isin"] if v["tipo"] == "fondo" else v["codigo"],
                 "yahoo": y["ticker"]}
         if v["tipo"] == "plan":
+            g = _universo.fuente(v, "gestora")
+            if g:
+                item["gestora"] = (g["parser"], g["url"])
             planes.append(item)
             continue
         if _universo.fuente(v, "quefondos") is None:
@@ -159,6 +163,22 @@ def parse_yahoo(texto):
     return _r(estado="sin datos")
 
 
+def parse_yahoo_con_serie(texto):
+    """Como parse_yahoo, y ademas «serie»: [(fecha, cierre)] de los dias con dato de la respuesta (unos 10)."""
+    r = parse_yahoo(texto)
+    if r["estado"] != "OK":
+        return r
+    res = json.loads(texto)["chart"]["result"][0]
+    try:
+        zona = zoneinfo.ZoneInfo((res.get("meta") or {}).get("exchangeTimezoneName") or "UTC")
+    except Exception:  # noqa: BLE001
+        zona = datetime.timezone.utc
+    cierres = (((res.get("indicators") or {}).get("quote") or [{}])[0]).get("close") or []
+    serie = [(datetime.datetime.fromtimestamp(t, zona).date().isoformat(), float(c))
+             for t, c in zip(res.get("timestamp") or [], cierres) if c is not None]
+    return {**r, "serie": serie}
+
+
 def parse_ft(html):
     t = texto_plano(html)
     p = re.search(r"Price \((?:EUR|GBP|USD)\)\s*([\d.,]+)", t)
@@ -227,7 +247,19 @@ def parse_generica(html):
     return _r(estado="formato no reconocido")
 
 
-PARSERS_GESTORA = {"renta4": parse_renta4, "cobas": parse_cobas, "generica": parse_generica}
+def parse_merchbanc(html):
+    """Web de Merchbanc (plan): '23-Dic-2026 Fecha 16,53% Rentab. 2026 20,250 € Valor Liquidativo'.
+
+    El dato va ANTES de su etiqueta. Hacen falta los dos: sin fecha o sin VL no se da nada."""
+    t = texto_plano(html)
+    d = re.search(r"(\d{1,2})-([A-Za-z]{3})[a-z]*-(\d{4})\s+Fecha\b", t)
+    p = re.search(r"([\d.]+,\d{2,6})\s*€\s*Valor Liquidativo", t, re.I)
+    if not d or not p or d.group(2).lower() not in MESES_ES:
+        return _r(estado="formato no reconocido")
+    return _r(num_es(p.group(1)), fecha_iso(d.group(3), MESES_ES[d.group(2).lower()], d.group(1)), "OK (gestora)")
+
+
+PARSERS_GESTORA = {"merchbanc": parse_merchbanc, "renta4": parse_renta4, "cobas": parse_cobas, "generica": parse_generica}
 
 
 def leer(url, parser):
@@ -254,7 +286,7 @@ def tareas(catalogo=None):
     yurl = lambda tk: YAHOO_URL.format(ticker=urllib.parse.quote(tk, safe=""))  # noqa: E731
     out = []
     for f in FONDOS:
-        out.append(("fondo", f["id"], f["codigo"], "Yahoo", yurl(f["yahoo"]), parse_yahoo))
+        out.append(("fondo", f["id"], f["codigo"], "Yahoo", yurl(f["yahoo"]), parse_yahoo_con_serie))
         out.append(("fondo", f["id"], f["codigo"], "FT", FT_URL.format(codigo=f["codigo"]), parse_ft))
         if not f.get("sin_quefondos"):
             out.append(("fondo", f["id"], f["codigo"], "quefondos", QF_FONDO.format(codigo=f["codigo"]), parse_quefondos))
@@ -266,8 +298,11 @@ def tareas(catalogo=None):
             tipo, url = f["gestora"]
             out.append(("fondo", f["id"], f["codigo"], "gestora", url, PARSERS_GESTORA[tipo]))
     for p in PLANES:
-        out.append(("plan", p["id"], p["codigo"], "Yahoo", yurl(p["yahoo"]), parse_yahoo))
+        out.append(("plan", p["id"], p["codigo"], "Yahoo", yurl(p["yahoo"]), parse_yahoo_con_serie))
         out.append(("plan", p["id"], p["codigo"], "quefondos", QF_PLAN.format(codigo=p["codigo"]), parse_quefondos))
+        if p.get("gestora"):
+            tipo, url = p["gestora"]
+            out.append(("plan", p["id"], p["codigo"], "gestora", url, PARSERS_GESTORA[tipo]))
     cat = catalogo if catalogo is not None else cargar_tickers_catalogo()
     for i in INDICES:
         if i in cat:
@@ -301,6 +336,8 @@ def capturar(ahora=None, lector=leer, catalogo=None):
         if r["fecha"]:
             fila["desfase_naturales"] = (ahora.date() - datetime.date.fromisoformat(r["fecha"])).days
             fila["desfase_habiles"] = dias_habiles(r["fecha"], dia)
+        if r.get("serie"):
+            fila["_serie"] = r["serie"]  # no se guarda en el CSV ni en el JSON: lo recoge guardar_series_yahoo
         filas.append(fila)
     # retraso de cada fuente frente a la mas al dia del mismo instrumento
     mejor = {}
@@ -353,6 +390,31 @@ def guardar_csv(filas, dir_=CAPTURAS_DIR):
         for f in filas:
             w.writerow([_fmt(f[c]) for c in CABECERA])
     return path
+
+
+def guardar_series_yahoo(filas, universo, path=None):
+    """Anade a series_yahoo.csv los dias que aun no estaban (id, fecha). Nunca cambia uno ya escrito. Devuelve cuantos."""
+    path = Path(path) if path else SERIES_YAHOO_PATH
+    id_de = {v["id_comparador"]: v["id"] for v in universo["vehiculos"] if v.get("id_comparador")}
+    ya = set()
+    if path.exists():
+        with path.open(encoding="utf-8", newline="") as fh:
+            ya = {(r["id"], r["fecha"]) for r in csv.DictReader(fh)}
+    nuevas = []
+    for f in filas:
+        for fecha, precio in f.get("_serie") or []:
+            clave = (id_de.get(f["id"]), fecha)
+            if clave[0] and fecha < f["captura"] and clave not in ya:
+                ya.add(clave)
+                nuevas.append([clave[0], fecha, repr(precio), "yahoo_serie"])
+    if nuevas:
+        nuevo = not path.exists()
+        with path.open("a", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh, lineterminator="\n")
+            if nuevo:
+                w.writerow(["id", "fecha", "precio", "fuente"])
+            w.writerows(nuevas)
+    return len(nuevas)
 
 
 def leer_historial(dias=DIAS_RESUMEN, hoy=None, dir_=CAPTURAS_DIR):
@@ -461,6 +523,12 @@ def main(argv=None):
         RESUMEN_PATH.write_text(construir_resumen(ultima, leer_historial()), encoding="utf-8")
         return 0
     filas = capturar()
+    try:  # 26/12/2026: si falla, solo avisa; la captura sigue
+        print(f"Series de Yahoo: {guardar_series_yahoo(filas, _universo.cargar_universo())} dias nuevos.")
+    except Exception as e:  # noqa: BLE001
+        print(f"AVISO series: no se pudieron guardar ({type(e).__name__}: {e}).", file=sys.stderr)
+    for f in filas:
+        f.pop("_serie", None)
     escribir_salidas(filas)
     try:  # 25/10/2026 (F1.2): ademas del CSV de siempre, cada lectura va al crudo. Si falla, solo avisa.
         n = _crudo.anadir_filas(_crudo.filas_de_comparador(filas, _universo.cargar_universo()))

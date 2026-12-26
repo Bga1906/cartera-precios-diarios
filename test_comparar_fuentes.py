@@ -133,7 +133,7 @@ def test_tareas_incluye_todas_las_fuentes_e_indices_del_catalogo():
     # iShares EM no esta en quefondos (ISIN nuevo): no se pide
     assert {x[3] for x in t if x[1] == "ishares-emerging-markets"} == {"Yahoo", "FT"}
     assert any("r4.com" in x[4] and "ES0146309002" in x[4] for x in t if x[1] == "horos-value-internacional")
-    assert {x[3] for x in t if x[0] == "plan"} == {"Yahoo", "quefondos"}
+    assert {x[3] for x in t if x[0] == "plan"} == {"Yahoo", "quefondos", "gestora"}
     assert {x[1] for x in t if x[0] == "indice"} == set(c.INDICES)
 
 

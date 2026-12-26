@@ -1,0 +1,7 @@
+id,fecha,precio,fuente
+myinvestor-cobas:ES0146309002,2026-11-06,217.177002,gestora_serie
+myinvestor-cobas:ES0146309002,2026-12-01,218.233721,gestora_serie
+myinvestor-cobas:ES0146309002,2026-12-02,220.209092,gestora_serie
+myinvestor-cobas:ES0146309002,2026-12-04,219.673621,gestora_serie
+myinvestor-cobas:ES0165243025,2026-11-25,1.26569,ft_serie
+myinvestor:plan-pensiones,2026-11-30,19.9607,yahoo_serie
