@@ -718,10 +718,17 @@
    "tipo": "fondo"
   },
   "myinvestor:plan-pensiones": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-22",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "ok",
+   "fecha_dato": "2026-12-23",
+   "fuente_elegida": "gestora",
    "lecturas": [
+    {
+     "estado": "ok",
+     "fecha_dato": "2026-12-23",
+     "fuente": "gestora",
+     "moneda": "EUR",
+     "precio": 20.25
+    },
     {
      "estado": "ok",
      "fecha_dato": "2026-12-22",
@@ -738,8 +745,8 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "el dato tiene 3 dias de atraso",
-   "precio": 20.107009887695312,
+   "motivo": "primera fuente al dia",
+   "precio": 20.25,
    "precios_json_eur": 20.107009887695312,
    "tipo": "plan"
   },
@@ -899,10 +906,10 @@
   }
  },
  "fecha": "2026-12-26",
- "hasta": "2026-12-26T11:13:00Z",
+ "hasta": "2026-12-26T13:10:39Z",
  "resumen": {
-  "dudoso": 9,
-  "ok": 23
+  "dudoso": 8,
+  "ok": 24
  },
  "version": 1
 }
