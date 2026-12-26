@@ -192,3 +192,22 @@ def test_freno_de_merchbanc_en_el_historico(tmp_path):
     assert hacer(tmp_path, mala)["p:P"]["ultimo_movimiento"]["estado"] == "dudoso"
     m = hacer(tmp_path, mala + [("2026-12-10T01:00:00Z", "p:P", "yahoo", 20.24, "2026-12-08")])["p:P"]["ultimo_movimiento"]
     assert (m["vl"], m["estado"]) == (20.24, "ok")
+
+
+def _con_relleno(precio):
+    lec = lambda p, d: {"ft": {"fuente": "ft", "precio": p, "moneda": "EUR", "fecha_dato": d, "estado": "ok", "captura_utc": "2026-12-09T18:00:00Z"}}
+    return h.construir(UNI, {"f:A": {"2026-12-04": lec(200.0, "2026-12-04"), "2026-12-08": lec(202.0, "2026-12-08")}}, {},
+                       {("f:A", "2026-12-07"): (precio, "manual")}, HASTA)
+
+
+def test_un_relleno_disparatado_queda_dudoso_y_uno_normal_no():
+    assert _con_relleno(260.0)["fondos"]["f:A"]["ultimo_movimiento"]["estado"] == "dudoso"
+    m = _con_relleno(201.0)["fondos"]["f:A"]["ultimo_movimiento"]
+    assert m["estado"] == "ok" and m["fecha_anterior"] == "2026-12-07"
+
+
+def test_fichero_ligero_dice_lo_mismo_sin_las_series():
+    doc = _con_relleno(201.0)
+    lig = h.ligero(doc)
+    assert lig["hasta"] == doc["hasta"] and set(lig["fondos"]) == set(doc["fondos"])
+    assert all(lig["fondos"][i]["ultimo_movimiento"] == f["ultimo_movimiento"] and "serie" not in lig["fondos"][i] for i, f in doc["fondos"].items())

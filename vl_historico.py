@@ -26,6 +26,9 @@ HERE = Path(__file__).resolve().parent
 RELLENOS = [("series_yahoo", HERE / "fuentes_vl" / "series_yahoo.csv"), ("manual", HERE / "fuentes_vl" / "vl_relleno.csv")]
 TIPOS = ("fondo", "plan")
 SALIDA = "vl_fondos.json"
+SALIDA_LIGERA = "vl_movimientos.json"  # solo el ultimo movimiento: es lo que lee la app (el completo crece cada dia)
+# Un relleno que se separa mas de esto del VL anterior o del siguiente no es de fiar. (Mayor salto real en dos meses: 7,9 %.)
+FRENO_RELLENO = 0.10
 # FT da 2 decimales. Si nadie ha dado aun los exactos, el redondeo puede inventarse un movimiento (en un fondo de 1,27 EUR,
 # hasta un 0,4 %). Por encima de este margen el movimiento sale «provisional».
 MAX_REDONDEO_PCT = 0.05
@@ -149,6 +152,11 @@ def construir(universo, por_id, vistas, rellenos, hasta):
         for a, b in zip(serie, serie[1:]):
             if b["fecha"] in solo_gestora and abs(b["vl"] / a["vl"] - 1) > _inspector.FRENO_GESTORA.get(v["tipo"], 1):
                 b["estado"] = "dudoso"
+        for a, b in zip(serie, serie[1:]):
+            if abs(b["vl"] / a["vl"] - 1) > FRENO_RELLENO:
+                for x in (a, b):
+                    if x["estado"] == "relleno":
+                        x["estado"] = "dudoso"
         huecos = []
         if serie:
             d, fin = datetime.date.fromisoformat(serie[0]["fecha"]), datetime.date.fromisoformat(serie[-1]["fecha"])
@@ -162,6 +170,12 @@ def construir(universo, por_id, vistas, rellenos, hasta):
             "nota": "VL por su fecha real. laborables_sin_vl incluye festivos: no todo hueco es un fallo.", "fondos": fondos}
 
 
+def ligero(doc):
+    """El mismo documento sin las series."""
+    return {"version": doc["version"], "hasta": doc["hasta"],
+            "fondos": {i: {k: f[k] for k in ("tipo", "moneda", "ultimo_movimiento")} for i, f in doc["fondos"].items()}}
+
+
 def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
     hasta = (_inspector._dt(argv[argv.index("--hasta") + 1]) if "--hasta" in argv
@@ -172,7 +186,8 @@ def main(argv=None):
     por_id, vistas = leer_todo_el_crudo(hasta, ids)
     doc = construir(universo, por_id, vistas, leer_rellenos(), hasta)
     carpeta.mkdir(parents=True, exist_ok=True)
-    (carpeta / SALIDA).write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
+    for nombre, d in ((SALIDA, doc), (SALIDA_LIGERA, ligero(doc))):
+        (carpeta / nombre).write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
     for id_, f in doc["fondos"].items():
         m = f["ultimo_movimiento"]
         print(f"  {id_:<32} {len(f['serie']):>3} dias  " + (f"{m['fecha_anterior']} -> {m['fecha']}  {m['variacion_pct']:+.2f} %" if m else "sin movimiento")
