@@ -31,12 +31,15 @@ PRECIOS_ULTIMO = HERE / "precios" / "ultimo.json"
 # twelve_data...) se guardan y se comparan, pero nunca ganan.
 JERARQUIA = {
     "fondo": ["ft", "yahoo", "quefondos"],
-    "plan": ["yahoo", "quefondos"],
+    "plan": ["gestora", "yahoo", "quefondos"],  # 26/12/2026: Merchbanc publica antes y es la gestora
     "accion": ["yahoo", "google_finance"],
     "etf": ["yahoo", "google_finance"],
     "cripto": ["yahoo", "coingecko", "google_finance"],
     "materia_prima": ["gold-api"],
 }
+# Fuentes que valen igual que la primera: elegirlas NO es un «respaldo». Importa: el Sheet de fondos y la app solo
+# aceptan el plan con estado «ok», asi que si Merchbanc no contesta el plan debe seguir como hasta ahora.
+COPRIMARIAS = {"plan": ("gestora", "yahoo")}
 # Fuentes de precio "spot" (el precio de AHORA): la API no da fecha, asi que su fecha es la de la captura (UTC).
 SPOT_SIN_FECHA = ("gold-api",)
 UMBRAL_DIFERENCIA = 0.005   # 0,5 %
@@ -52,6 +55,11 @@ VENTANA_HORAS = 36
 FRESCO_DIAS_HABILES_FONDO = 0
 FUENTES_2_DECIMALES = ("ft",)
 TOLERANCIA_REDONDEO = 0.005 + 1e-9
+# La web de Merchbanc (plan) da 3 decimales: misma idea, con su propia tolerancia.
+REDONDEO = {**{f: TOLERANCIA_REDONDEO for f in FUENTES_2_DECIMALES}, "gestora": 0.0005 + 1e-9}
+# Freno de la gestora del plan: es una web leida a mano y va por delante, asi que nadie la contrasta. Si se aleja mas de
+# esto de la lectura mas reciente de otra fuente, no se usa y el plan sigue con Yahoo. (Mayor salto real en dos meses: 3,7 %.)
+FRENO_GESTORA = {"plan": 0.10}
 SIN_DIAS_HABILES = ("cripto", "materia_prima")  # estos se miden en dias naturales
 
 
@@ -127,6 +135,23 @@ def _valida(l, tipo):
     return True
 
 
+def frenar(vehiculo, lecturas):
+    """(lecturas, motivo). Invalida la lectura «gestora» si da un salto que no confirma nadie. No toca las demas."""
+    tipo, g = vehiculo["tipo"], lecturas.get("gestora")
+    limite = FRENO_GESTORA.get(tipo)
+    if limite is None or g is None or not _valida(g, tipo):
+        return lecturas, None
+    otras = [l for n, l in lecturas.items() if n != "gestora" and n in JERARQUIA[tipo] and _valida(l, tipo) and l["precio"] > 0]
+    if not otras:
+        return lecturas, None
+    ref = max(otras, key=lambda l: l["fecha_dato"])
+    salto = g["precio"] / ref["precio"] - 1
+    if abs(salto) <= limite:
+        return lecturas, None
+    motivo = f"gestora descartada: salto de {salto * 100:.1f} % frente a {ref['fuente']} sin confirmar"
+    return {**lecturas, "gestora": {**g, "estado": motivo}}, motivo
+
+
 def decidir(vehiculo, lecturas, hasta_dia):
     """Elige el precio oficial de un vehiculo. lecturas = {fuente: lectura}. Devuelve el diccionario de salida."""
     tipo = vehiculo["tipo"]
@@ -150,8 +175,9 @@ def decidir(vehiculo, lecturas, hasta_dia):
     if frescas:
         elegida = frescas[0]
         rango = jerarquia.index(elegida)
-        estado = "ok" if rango == 0 else "respaldo"
-        if rango:
+        primaria = rango == 0 or elegida in COPRIMARIAS.get(tipo, ())
+        estado = "ok" if primaria else "respaldo"
+        if not primaria:
             saltadas = [n for n in jerarquia[:rango]]
             motivos.append(f"respaldo: {', '.join(saltadas)} sin dato valido o atrasado")
     else:
@@ -159,11 +185,11 @@ def decidir(vehiculo, lecturas, hasta_dia):
         motivos.append("ninguna fuente de la jerarquia esta al dia")
     l = validas[elegida]
     extra = {}
-    if elegida in FUENTES_2_DECIMALES:
+    if elegida in REDONDEO:
         for n in jerarquia:
             o = validas.get(n)
             if (n != elegida and o and o["fecha_dato"] == l["fecha_dato"] and (o["moneda"] or l["moneda"]) == l["moneda"]
-                    and abs(o["precio"] - l["precio"]) <= TOLERANCIA_REDONDEO and o["precio"] != l["precio"]):
+                    and abs(o["precio"] - l["precio"]) <= REDONDEO[elegida] and o["precio"] != l["precio"]):
                 extra = {"decimales_de": n, "precio_" + elegida: l["precio"]}
                 l = {**l, "precio": o["precio"]}
                 motivos.append(f"decimales de {n} (mismo VL)")
@@ -190,7 +216,14 @@ def inspeccionar(universo, filas_crudo, hasta, precios_ultimo=None):
     lecs = lecturas_por_vehiculo(filas_crudo)
     activos = {}
     for v in _universo.vehiculos(universo):
-        r = decidir(v, lecs.get(v["id"], {}), hasta_dia)
+        lecturas, freno = frenar(v, lecs.get(v["id"], {}))
+        r = decidir(v, lecturas, hasta_dia)
+        if freno:
+            r["motivo"] += "; " + freno
+        elif v["tipo"] in FRENO_GESTORA and r["fuente_elegida"] == "gestora" and sum(
+                x["estado"] == "ok" and x["fuente"] in JERARQUIA[v["tipo"]] for x in r["lecturas"]) == 1:
+            r["estado_precio"] = "dudoso"
+            r["motivo"] += "; solo contesta la gestora: no hay con que comparar"
         ref = ((precios_ultimo or {}).get("activos") or {}).get(v["id"]) or {}
         if ref.get("price") is not None:
             r["precios_json_eur"] = ref["price"]  # solo de referencia durante el periodo en paralelo

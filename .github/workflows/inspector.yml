@@ -35,6 +35,11 @@ jobs:
       - name: Elegir el precio oficial
         run: python3 inspector.py | tee inspector.txt
 
+      # Si esto falla, el precio oficial sale igual: es un fichero aparte.
+      - name: Historico de VL por su fecha real
+        continue-on-error: true
+        run: python3 vl_historico.py
+
       - name: Resumen
         run: |
           { echo '```'; cat inspector.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
