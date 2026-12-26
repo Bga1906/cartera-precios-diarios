@@ -975,3 +975,41 @@ fondos,plan-myinvestor-indexado-global,N5396,Sector,Materiales básicos,3.3397,2
 fondos,plan-myinvestor-indexado-global,N5396,Sector,Servicios públicos,2.2563,2026-11-20,"Aproximación: 89 % MSCI World + 11 % MSCI EM (reparto oficial por regiones de MyInvestor; replica el ACWI), carteras iShares 20/11/2026 (País/Sector de iShares 15/10/2026)",B
 fondos,plan-myinvestor-indexado-global,N5396,Sector,Inmobiliario,1.4528,2026-11-20,"Aproximación: 89 % MSCI World + 11 % MSCI EM (reparto oficial por regiones de MyInvestor; replica el ACWI), carteras iShares 20/11/2026 (País/Sector de iShares 15/10/2026)",B
 fondos,plan-myinvestor-indexado-global,N5396,Sector,Liquidez,0.3007,2026-11-20,"Aproximación: 89 % MSCI World + 11 % MSCI EM (reparto oficial por regiones de MyInvestor; replica el ACWI), carteras iShares 20/11/2026 (País/Sector de iShares 15/10/2026)",B
+trade_republic,ftse-high-dividend,VGWD,Empresa,JPMorgan Chase,1.9783,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (10 mayores + resto)",A
+trade_republic,ftse-high-dividend,VGWD,Empresa,Samsung Electronics,1.53519,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (10 mayores + resto)",A
+trade_republic,ftse-high-dividend,VGWD,Empresa,ExxonMobil,1.5264,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (10 mayores + resto)",A
+trade_republic,ftse-high-dividend,VGWD,Empresa,Johnson & Johnson,1.49906,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (10 mayores + resto)",A
+trade_republic,ftse-high-dividend,VGWD,Empresa,AbbVie,1.18325,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (10 mayores + resto)",A
+trade_republic,ftse-high-dividend,VGWD,Empresa,Procter & Gamble,0.92505,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (10 mayores + resto)",A
+trade_republic,ftse-high-dividend,VGWD,Empresa,Chevron,0.90274,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (10 mayores + resto)",A
+trade_republic,ftse-high-dividend,VGWD,Empresa,Cisco Systems,0.89044,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (10 mayores + resto)",A
+trade_republic,ftse-high-dividend,VGWD,Empresa,Coca-Cola,0.8541,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (10 mayores + resto)",A
+trade_republic,ftse-high-dividend,VGWD,Empresa,Home Depot,0.81283,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (10 mayores + resto)",A
+trade_republic,ftse-high-dividend,VGWD,Empresa,"No aplica (resto diversificado): 2.422 empresas más del FTSE All-World High Dividend Yield, ninguna > 0,82 %",87.89264,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (10 mayores + resto)",A
+trade_republic,ftse-high-dividend,VGWD,País,Estados Unidos,40.68,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,Japón,9.04,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,Reino Unido,6.83,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,Canadá,4.4,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,Suiza,4.07,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,Francia,4.02,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,China,3.2,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,Australia,3.18,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,Alemania,2.97,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,Taiwán,2.86,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,Corea del Sur,2.66,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,España,1.9,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,Suecia,1.4,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,Italia,1.34,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,India,1.31,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,País,Sin desglosar,10.14,2026-11-30,"Vanguard, ficha oficial del ETF IE00B8GKDB10, 30/11/2026 (15 mayores)",A
+trade_republic,ftse-high-dividend,VGWD,Sector,Servicios financieros,28.71,2026-11-30,"Morningstar vía Fidelity, ETF IE00B8GKDB10, 30/11/2026",B
+trade_republic,ftse-high-dividend,VGWD,Sector,Salud,12.11,2026-11-30,"Morningstar vía Fidelity, ETF IE00B8GKDB10, 30/11/2026",B
+trade_republic,ftse-high-dividend,VGWD,Sector,Industria,11.4,2026-11-30,"Morningstar vía Fidelity, ETF IE00B8GKDB10, 30/11/2026",B
+trade_republic,ftse-high-dividend,VGWD,Sector,Tecnología,8.92,2026-11-30,"Morningstar vía Fidelity, ETF IE00B8GKDB10, 30/11/2026",B
+trade_republic,ftse-high-dividend,VGWD,Sector,Consumo defensivo,8.87,2026-11-30,"Morningstar vía Fidelity, ETF IE00B8GKDB10, 30/11/2026",B
+trade_republic,ftse-high-dividend,VGWD,Sector,Energía,8.74,2026-11-30,"Morningstar vía Fidelity, ETF IE00B8GKDB10, 30/11/2026",B
+trade_republic,ftse-high-dividend,VGWD,Sector,Consumo cíclico,7.12,2026-11-30,"Morningstar vía Fidelity, ETF IE00B8GKDB10, 30/11/2026",B
+trade_republic,ftse-high-dividend,VGWD,Sector,Servicios públicos,5.36,2026-11-30,"Morningstar vía Fidelity, ETF IE00B8GKDB10, 30/11/2026",B
+trade_republic,ftse-high-dividend,VGWD,Sector,Materiales básicos,4.47,2026-11-30,"Morningstar vía Fidelity, ETF IE00B8GKDB10, 30/11/2026",B
+trade_republic,ftse-high-dividend,VGWD,Sector,Servicios de comunicación,3.54,2026-11-30,"Morningstar vía Fidelity, ETF IE00B8GKDB10, 30/11/2026",B
+trade_republic,ftse-high-dividend,VGWD,Sector,Inmobiliario,0.76,2026-11-30,"Morningstar vía Fidelity, ETF IE00B8GKDB10, 30/11/2026",B
