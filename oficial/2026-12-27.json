@@ -1,8 +1,8 @@
 {
  "activos": {
   "bitcoin:btc": {
-   "estado_precio": "ok",
-   "fecha_dato": "2026-12-26",
+   "estado_precio": "dudoso",
+   "fecha_dato": "2026-12-27",
    "fuente_elegida": "yahoo",
    "lecturas": [
     {
@@ -14,16 +14,16 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-26",
+     "fecha_dato": "2026-12-27",
      "fuente": "yahoo",
      "moneda": "EUR",
-     "precio": 46056.82
+     "precio": 45889.44
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
-   "precio": 46056.82,
-   "precios_json_eur": 46056.82,
+   "motivo": "google_finance difiere 0.62 % con la misma fecha",
+   "precio": 45889.44,
+   "precios_json_eur": 45895.88,
    "tipo": "cripto"
   },
   "mexem:AMZN": {
@@ -752,28 +752,28 @@
   },
   "oro-fisico:joyeria": {
    "estado_precio": "ok",
-   "fecha_dato": "2026-12-26",
+   "fecha_dato": "2026-12-27",
    "fuente_elegida": "gold-api",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-26",
+     "fecha_dato": "2026-12-27",
      "fuente": "gold-api",
      "moneda": "USD",
-     "precio": 3636.98999
+     "precio": 3629.540039
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-27",
      "fuente": "yahoo",
      "moneda": "USD",
-     "precio": 3646.7
+     "precio": 3643.9
     }
    ],
    "moneda": "USD",
    "motivo": "primera fuente al dia",
-   "precio": 3636.98999,
-   "precios_json_eur": 81.99996033739609,
+   "precio": 3629.540039,
+   "precios_json_eur": 81.83199295552393,
    "tipo": "materia_prima"
   },
   "trade-republic:Copper Miners USD (Acc)": {
@@ -906,10 +906,10 @@
   }
  },
  "fecha": "2026-12-27",
- "hasta": "2026-12-27T14:31:04Z",
+ "hasta": "2026-12-27T23:26:17Z",
  "resumen": {
-  "dudoso": 8,
-  "ok": 24
+  "dudoso": 9,
+  "ok": 23
  },
  "version": 1
 }
