@@ -470,10 +470,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": 225.47
+     "precio": 226.09
     },
     {
      "estado": "ok",
@@ -530,24 +530,23 @@
    "tipo": "fondo"
   },
   "myinvestor-cobas:ES0173311103": {
-   "decimales_de": "yahoo",
    "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-22",
+   "fecha_dato": "2026-12-23",
    "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 31.42
+     "precio": 31.71
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-23",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": 31.42
+     "precio": 31.71
     },
     {
      "estado": "ok",
@@ -565,9 +564,8 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL); el dato tiene 4 dias de atraso",
-   "precio": 31.420120239257812,
-   "precio_ft": 31.42,
+   "motivo": "el dato tiene 3 dias de atraso",
+   "precio": 31.71,
    "precios_json_eur": 31.420120239257812,
    "tipo": "fondo"
   },
@@ -670,6 +668,7 @@
    "tipo": "fondo"
   },
   "myinvestor-cobas:LU0625737910": {
+   "decimales_de": "yahoo",
    "estado_precio": "ok",
    "fecha_dato": "2026-12-24",
    "fuente_elegida": "ft",
@@ -690,22 +689,23 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "renta4",
      "moneda": "EUR",
-     "precio": 125.41
+     "precio": 125.59
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "yahoo",
      "moneda": "EUR",
-     "precio": 125.41000366210938
+     "precio": 125.58999633789062
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
-   "precio": 125.59,
+   "motivo": "decimales de yahoo (mismo VL)",
+   "precio": 125.58999633789062,
+   "precio_ft": 125.59,
    "precios_json_eur": 125.41000366210938,
    "tipo": "fondo"
   },
@@ -898,7 +898,7 @@
   }
  },
  "fecha": "2026-12-28",
- "hasta": "2026-12-28T17:44:56Z",
+ "hasta": "2026-12-28T22:38:15Z",
  "resumen": {
   "dudoso": 12,
   "ok": 6,
