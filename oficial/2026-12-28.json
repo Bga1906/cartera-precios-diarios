@@ -10,7 +10,7 @@
      "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 45529.1395
+     "precio": 45522.27863
     },
     {
      "estado": "ok",
@@ -27,16 +27,16 @@
    "tipo": "cripto"
   },
   "mexem:AMZN": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-24",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "respaldo",
+   "fecha_dato": "2026-12-28",
+   "fuente_elegida": "google_finance",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 274.21
+     "precio": 273.59
     },
     {
      "estado": "ok",
@@ -47,22 +47,22 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "el dato tiene 2 dias de atraso",
-   "precio": 274.21,
+   "motivo": "respaldo: yahoo sin dato valido o atrasado",
+   "precio": 273.59,
    "precios_json_eur": 256.3908368396447,
    "tipo": "accion"
   },
   "mexem:APR0": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-24",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "respaldo",
+   "fecha_dato": "2026-12-28",
+   "fuente_elegida": "google_finance",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 5.8
+     "precio": 5.84
     },
     {
      "estado": "ok",
@@ -73,8 +73,8 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "el dato tiene 2 dias de atraso",
-   "precio": 5.8,
+   "motivo": "respaldo: yahoo sin dato valido o atrasado",
+   "precio": 5.84,
    "precios_json_eur": 5.8,
    "tipo": "accion"
   },
@@ -105,16 +105,16 @@
    "tipo": "accion"
   },
   "mexem:E5S1": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-23",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "respaldo",
+   "fecha_dato": "2026-12-28",
+   "fuente_elegida": "google_finance",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 8.95
+     "precio": 9.0
     },
     {
      "estado": "ok",
@@ -125,22 +125,22 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "el dato tiene 3 dias de atraso",
-   "precio": 8.95,
+   "motivo": "respaldo: yahoo sin dato valido o atrasado",
+   "precio": 9.0,
    "precios_json_eur": 8.95,
    "tipo": "accion"
   },
   "mexem:ERO": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-24",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "respaldo",
+   "fecha_dato": "2026-12-28",
+   "fuente_elegida": "google_finance",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 19.99
+     "precio": 19.94
     },
     {
      "estado": "ok",
@@ -151,22 +151,22 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "el dato tiene 2 dias de atraso",
-   "precio": 19.99,
+   "motivo": "respaldo: yahoo sin dato valido o atrasado",
+   "precio": 19.94,
    "precios_json_eur": 18.69097709209911,
    "tipo": "accion"
   },
   "mexem:GOOGL": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-24",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "respaldo",
+   "fecha_dato": "2026-12-28",
+   "fuente_elegida": "google_finance",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 292.91
+     "precio": 289.12
     },
     {
      "estado": "ok",
@@ -177,22 +177,22 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "el dato tiene 2 dias de atraso",
-   "precio": 292.91,
+   "motivo": "respaldo: yahoo sin dato valido o atrasado",
+   "precio": 289.12,
    "precios_json_eur": 273.87564282374944,
    "tipo": "accion"
   },
   "mexem:IDR": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-24",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "respaldo",
+   "fecha_dato": "2026-12-28",
+   "fuente_elegida": "google_finance",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 71.28
+     "precio": 71.6
     },
     {
      "estado": "ok",
@@ -203,22 +203,22 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "el dato tiene 2 dias de atraso",
-   "precio": 71.28,
+   "motivo": "respaldo: yahoo sin dato valido o atrasado",
+   "precio": 71.6,
    "precios_json_eur": 71.28,
    "tipo": "accion"
   },
   "mexem:KRKNF": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-24",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "respaldo",
+   "fecha_dato": "2026-12-28",
+   "fuente_elegida": "google_finance",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 2.42
+     "precio": 2.37
     },
     {
      "estado": "ok",
@@ -229,22 +229,22 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "el dato tiene 2 dias de atraso",
-   "precio": 2.415,
+   "motivo": "respaldo: yahoo sin dato valido o atrasado",
+   "precio": 2.37,
    "precios_json_eur": 2.2580645161290325,
    "tipo": "accion"
   },
   "mexem:META": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-24",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "respaldo",
+   "fecha_dato": "2026-12-28",
+   "fuente_elegida": "google_finance",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 736.89
+     "precio": 728.75
     },
     {
      "estado": "ok",
@@ -255,22 +255,22 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "el dato tiene 2 dias de atraso",
-   "precio": 736.89,
+   "motivo": "respaldo: yahoo sin dato valido o atrasado",
+   "precio": 728.75,
    "precios_json_eur": 689.0042075736326,
    "tipo": "accion"
   },
   "mexem:MP": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-24",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "respaldo",
+   "fecha_dato": "2026-12-28",
+   "fuente_elegida": "google_finance",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 41.56
+     "precio": 42.16
     },
     {
      "estado": "ok",
@@ -281,19 +281,19 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "el dato tiene 2 dias de atraso",
-   "precio": 41.56,
+   "motivo": "respaldo: yahoo sin dato valido o atrasado",
+   "precio": 42.16,
    "precios_json_eur": 38.85928003740066,
    "tipo": "accion"
   },
   "mexem:NXT": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-24",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "respaldo",
+   "fecha_dato": "2026-12-28",
+   "fuente_elegida": "google_finance",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "EUR",
      "precio": 1.03
@@ -307,22 +307,22 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "el dato tiene 2 dias de atraso",
-   "precio": 1.034,
+   "motivo": "respaldo: yahoo sin dato valido o atrasado",
+   "precio": 1.03,
    "precios_json_eur": 1.034,
    "tipo": "accion"
   },
   "mexem:OHLA": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-24",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "respaldo",
+   "fecha_dato": "2026-12-28",
+   "fuente_elegida": "google_finance",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 3.98
+     "precio": 4.03
     },
     {
      "estado": "ok",
@@ -333,22 +333,22 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "el dato tiene 2 dias de atraso",
-   "precio": 3.98,
+   "motivo": "respaldo: yahoo sin dato valido o atrasado",
+   "precio": 4.03,
    "precios_json_eur": 3.98,
    "tipo": "accion"
   },
   "mexem:PLTR": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-24",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "respaldo",
+   "fecha_dato": "2026-12-28",
+   "fuente_elegida": "google_finance",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 208.16
+     "precio": 206.06
     },
     {
      "estado": "ok",
@@ -359,22 +359,22 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "el dato tiene 2 dias de atraso",
-   "precio": 208.16,
+   "motivo": "respaldo: yahoo sin dato valido o atrasado",
+   "precio": 206.06,
    "precios_json_eur": 194.63300607760638,
    "tipo": "accion"
   },
   "mexem:RIG": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-24",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "respaldo",
+   "fecha_dato": "2026-12-28",
+   "fuente_elegida": "google_finance",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 4.78
+     "precio": 4.8
     },
     {
      "estado": "ok",
@@ -385,22 +385,22 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "el dato tiene 2 dias de atraso",
-   "precio": 4.78,
+   "motivo": "respaldo: yahoo sin dato valido o atrasado",
+   "precio": 4.8,
    "precios_json_eur": 4.4693782141187475,
    "tipo": "accion"
   },
   "mexem:TRE": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-24",
-   "fuente_elegida": "yahoo",
+   "estado_precio": "respaldo",
+   "fecha_dato": "2026-12-28",
+   "fuente_elegida": "google_finance",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 35.98
+     "precio": 36.1
     },
     {
      "estado": "ok",
@@ -411,8 +411,8 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "el dato tiene 2 dias de atraso",
-   "precio": 35.98,
+   "motivo": "respaldo: yahoo sin dato valido o atrasado",
+   "precio": 36.1,
    "precios_json_eur": 35.98,
    "tipo": "accion"
   },
@@ -906,10 +906,11 @@
   }
  },
  "fecha": "2026-12-28",
- "hasta": "2026-12-28T13:35:13Z",
+ "hasta": "2026-12-28T17:06:53Z",
  "resumen": {
-  "dudoso": 30,
-  "ok": 2
+  "dudoso": 16,
+  "ok": 2,
+  "respaldo": 14
  },
  "version": 1
 }
