@@ -1,16 +1,16 @@
 {
  "activos": {
   "bitcoin:btc": {
-   "estado_precio": "ok",
+   "estado_precio": "dudoso",
    "fecha_dato": "2026-12-29",
    "fuente_elegida": "yahoo",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-28",
+     "fecha_dato": "2026-12-29",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 45522.27863
+     "precio": 46105.30587
     },
     {
      "estado": "ok",
@@ -21,7 +21,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "primera fuente al dia",
+   "motivo": "google_finance difiere 0.54 % con la misma fecha",
    "precio": 45857.33,
    "precios_json_eur": 45860.34,
    "tipo": "cripto"
@@ -36,7 +36,7 @@
      "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 273.59
+     "precio": 274.04
     },
     {
      "estado": "ok",
@@ -140,7 +140,7 @@
      "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 19.94
+     "precio": 19.95
     },
     {
      "estado": "ok",
@@ -166,7 +166,7 @@
      "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 289.12
+     "precio": 290.16
     },
     {
      "estado": "ok",
@@ -218,7 +218,7 @@
      "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 2.37
+     "precio": 2.38
     },
     {
      "estado": "ok",
@@ -244,7 +244,7 @@
      "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 728.75
+     "precio": 729.11
     },
     {
      "estado": "ok",
@@ -270,7 +270,7 @@
      "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 42.16
+     "precio": 42.09
     },
     {
      "estado": "ok",
@@ -348,7 +348,7 @@
      "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 206.06
+     "precio": 206.82
     },
     {
      "estado": "ok",
@@ -365,7 +365,7 @@
    "tipo": "accion"
   },
   "mexem:RIG": {
-   "estado_precio": "dudoso",
+   "estado_precio": "ok",
    "fecha_dato": "2026-12-28",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -374,7 +374,7 @@
      "fecha_dato": "2026-12-28",
      "fuente": "google_finance",
      "moneda": "USD",
-     "precio": 4.8
+     "precio": 4.88
     },
     {
      "estado": "ok",
@@ -385,7 +385,7 @@
     }
    ],
    "moneda": "USD",
-   "motivo": "google_finance difiere 1.64 % con la misma fecha",
+   "motivo": "primera fuente al dia",
    "precio": 4.88,
    "precios_json_eur": 4.570572258124941,
    "tipo": "accion"
@@ -902,7 +902,7 @@
   }
  },
  "fecha": "2026-12-29",
- "hasta": "2026-12-29T04:03:18Z",
+ "hasta": "2026-12-29T04:21:38Z",
  "resumen": {
   "dudoso": 12,
   "ok": 20
