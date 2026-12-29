@@ -430,10 +430,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": 304.249809
+     "precio": 304.719923
     },
     {
      "estado": "ok",
@@ -451,7 +451,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "el dato tiene 3 dias de atraso",
+   "motivo": "ninguna fuente de la jerarquia esta al dia; el dato tiene 3 dias de atraso",
    "precio": 304.25,
    "precios_json_eur": 303.46990966796875,
    "tipo": "fondo"
@@ -902,7 +902,7 @@
   }
  },
  "fecha": "2026-12-29",
- "hasta": "2026-12-29T15:20:13Z",
+ "hasta": "2026-12-29T15:46:03Z",
  "resumen": {
   "dudoso": 11,
   "ok": 20,
