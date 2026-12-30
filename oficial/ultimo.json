@@ -417,16 +417,17 @@
    "tipo": "accion"
   },
   "myinvestor-cobas:ES0124037013": {
-   "estado_precio": "respaldo",
+   "decimales_de": "yahoo",
+   "estado_precio": "ok",
    "fecha_dato": "2026-12-28",
-   "fuente_elegida": "yahoo",
+   "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 304.25
+     "precio": 304.72
     },
     {
      "estado": "ok",
@@ -437,10 +438,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 303.469909
+     "precio": 304.249809
     },
     {
      "estado": "ok",
@@ -451,22 +452,24 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "respaldo: ft sin dato valido o atrasado",
+   "motivo": "decimales de yahoo (mismo VL)",
    "precio": 304.71990966796875,
+   "precio_ft": 304.72,
    "precios_json_eur": 304.71990966796875,
    "tipo": "fondo"
   },
   "myinvestor-cobas:ES0146309002": {
-   "estado_precio": "respaldo",
+   "decimales_de": "yahoo",
+   "estado_precio": "ok",
    "fecha_dato": "2026-12-28",
-   "fuente_elegida": "yahoo",
+   "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 226.09
+     "precio": 225.46
     },
     {
      "estado": "ok",
@@ -477,10 +480,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-28",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 225.470602
+     "precio": 225.456555
     },
     {
      "estado": "ok",
@@ -491,29 +494,31 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "respaldo: ft sin dato valido o atrasado",
+   "motivo": "decimales de yahoo (mismo VL)",
    "precio": 225.45654296875,
+   "precio_ft": 225.46,
    "precios_json_eur": 225.45654296875,
    "tipo": "fondo"
   },
   "myinvestor-cobas:ES0165243025": {
-   "estado_precio": "respaldo",
+   "decimales_de": "yahoo",
+   "estado_precio": "ok",
    "fecha_dato": "2026-12-28",
-   "fuente_elegida": "yahoo",
+   "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "ft",
      "moneda": "EUR",
      "precio": 1.32
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 1.316003
+     "precio": 1.317995
     },
     {
      "estado": "ok",
@@ -524,8 +529,9 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "respaldo: ft sin dato valido o atrasado",
+   "motivo": "decimales de yahoo (mismo VL)",
    "precio": 1.3179999589920044,
+   "precio_ft": 1.32,
    "precios_json_eur": 1.3179999589920044,
    "tipo": "fondo"
   },
@@ -544,17 +550,17 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-27",
      "fuente": "gestora",
      "moneda": "EUR",
      "precio": 31.84
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-24",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 31.42011
+     "precio": 31.8419
     },
     {
      "estado": "ok",
@@ -635,10 +641,9 @@
    "tipo": "fondo"
   },
   "myinvestor-cobas:IE00BM95B621": {
-   "decimales_de": "yahoo",
    "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-23",
-   "fuente_elegida": "ft",
+   "fecha_dato": "2026-12-24",
+   "fuente_elegida": "quefondos",
    "lecturas": [
     {
      "estado": "ok",
@@ -649,10 +654,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 35.27
+     "precio": 35.29
     },
     {
      "estado": "ok",
@@ -663,23 +668,23 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL); el dato tiene 5 dias de atraso",
-   "precio": 35.27000045776367,
-   "precio_ft": 35.27,
+   "motivo": "respaldo: ft, yahoo sin dato valido o atrasado; el dato tiene 4 dias de atraso",
+   "precio": 35.29,
    "precios_json_eur": 35.27000045776367,
    "tipo": "fondo"
   },
   "myinvestor-cobas:LU0625737910": {
-   "estado_precio": "respaldo",
+   "decimales_de": "yahoo",
+   "estado_precio": "ok",
    "fecha_dato": "2026-12-28",
-   "fuente_elegida": "yahoo",
+   "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-24",
+     "fecha_dato": "2026-12-28",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 125.59
+     "precio": 123.82
     },
     {
      "estado": "ok",
@@ -704,29 +709,31 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "respaldo: ft sin dato valido o atrasado",
+   "motivo": "decimales de yahoo (mismo VL)",
    "precio": 123.81999969482422,
+   "precio_ft": 123.82,
    "precios_json_eur": 123.81999969482422,
    "tipo": "fondo"
   },
   "myinvestor:plan-pensiones": {
+   "decimales_de": "quefondos",
    "estado_precio": "dudoso",
-   "fecha_dato": "2026-12-23",
+   "fecha_dato": "2026-12-24",
    "fuente_elegida": "gestora",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": 20.25
+     "precio": 20.262
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-22",
+     "fecha_dato": "2026-12-24",
      "fuente": "quefondos",
      "moneda": "EUR",
-     "precio": 20.107
+     "precio": 20.26243
     },
     {
      "estado": "ok",
@@ -737,8 +744,9 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "el dato tiene 5 dias de atraso",
-   "precio": 20.25,
+   "motivo": "decimales de quefondos (mismo VL); el dato tiene 4 dias de atraso",
+   "precio": 20.26243,
+   "precio_gestora": 20.262,
    "precios_json_eur": 20.107009887695312,
    "tipo": "plan"
   },
@@ -898,11 +906,10 @@
   }
  },
  "fecha": "2026-12-30",
- "hasta": "2026-12-30T14:38:16Z",
+ "hasta": "2026-12-30T15:04:58Z",
  "resumen": {
   "dudoso": 7,
-  "ok": 21,
-  "respaldo": 4
+  "ok": 25
  },
  "version": 1
 }
