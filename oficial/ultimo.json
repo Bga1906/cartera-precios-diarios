@@ -682,10 +682,10 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-29",
+     "fecha_dato": "2026-12-30",
      "fuente": "renta4",
      "moneda": "EUR",
-     "precio": 124.46
+     "precio": 126.24
     },
     {
      "estado": "ok",
@@ -702,17 +702,16 @@
    "tipo": "fondo"
   },
   "myinvestor:plan-pensiones": {
-   "decimales_de": "yahoo",
    "estado_precio": "ok",
-   "fecha_dato": "2026-12-29",
+   "fecha_dato": "2026-12-30",
    "fuente_elegida": "gestora",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-29",
+     "fecha_dato": "2026-12-30",
      "fuente": "gestora",
      "moneda": "EUR",
-     "precio": 20.458
+     "precio": 20.521
     },
     {
      "estado": "ok",
@@ -730,9 +729,8 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "decimales de yahoo (mismo VL)",
-   "precio": 20.457550048828125,
-   "precio_gestora": 20.458,
+   "motivo": "primera fuente al dia",
+   "precio": 20.521,
    "precios_json_eur": 20.457550048828125,
    "tipo": "plan"
   },
@@ -892,7 +890,7 @@
   }
  },
  "fecha": "2026-12-31",
- "hasta": "2026-12-31T15:15:38Z",
+ "hasta": "2026-12-31T19:57:31Z",
  "resumen": {
   "dudoso": 1,
   "ok": 31
