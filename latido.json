@@ -1,5 +1,5 @@
 {
- "generado_en": "2026-12-31T02:00:12Z",
+ "generado_en": "2026-12-31T02:57:18Z",
  "ventana_dias": 3,
  "origenes": {
   "github": {
@@ -7,7 +7,7 @@
    "lineas": 801
   },
   "google": {
-   "ultima_captura_utc": "2026-12-30T14:38:00Z",
+   "ultima_captura_utc": "2026-12-31T02:57:01Z",
    "lineas": 126
   }
  },
@@ -43,13 +43,13 @@
    "fallos": 0
   },
   "google/google_finance": {
-   "ultima_captura_utc": "2026-12-30T14:38:00Z",
+   "ultima_captura_utc": "2026-12-31T02:57:01Z",
    "ok": 126,
    "fallos": 0
   }
  },
  "oficial": {
-  "dudoso": 9,
-  "ok": 23
+  "dudoso": 3,
+  "ok": 29
  }
 }
