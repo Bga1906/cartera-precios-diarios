@@ -536,16 +536,17 @@
    "tipo": "fondo"
   },
   "myinvestor-cobas:ES0173311103": {
+   "decimales_de": "yahoo",
    "estado_precio": "dudoso",
    "fecha_dato": "2026-12-28",
-   "fuente_elegida": "yahoo",
+   "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-27",
+     "fecha_dato": "2026-12-28",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 31.84
+     "precio": 31.94
     },
     {
      "estado": "ok",
@@ -570,22 +571,24 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "respaldo: ft sin dato valido o atrasado; el dato tiene 3 dias de atraso",
+   "motivo": "decimales de yahoo (mismo VL); el dato tiene 3 dias de atraso",
    "precio": 31.943029403686523,
+   "precio_ft": 31.94,
    "precios_json_eur": 31.943029403686523,
    "tipo": "fondo"
   },
   "myinvestor-cobas:IE000QAZP7L2": {
-   "estado_precio": "respaldo",
+   "decimales_de": "yahoo",
+   "estado_precio": "ok",
    "fecha_dato": "2026-12-29",
-   "fuente_elegida": "yahoo",
+   "fuente_elegida": "ft",
    "lecturas": [
     {
-     "estado": "TimeoutError: The read operation timed out",
-     "fecha_dato": null,
+     "estado": "ok",
+     "fecha_dato": "2026-12-29",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": null
+     "precio": 13.05
     },
     {
      "estado": "ok",
@@ -596,8 +599,9 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "respaldo: ft sin dato valido o atrasado",
+   "motivo": "decimales de yahoo (mismo VL)",
    "precio": 13.045000076293945,
+   "precio_ft": 13.05,
    "precios_json_eur": 13.045000076293945,
    "tipo": "fondo"
   },
@@ -637,14 +641,14 @@
   "myinvestor-cobas:IE00BM95B621": {
    "estado_precio": "dudoso",
    "fecha_dato": "2026-12-24",
-   "fuente_elegida": "quefondos",
+   "fuente_elegida": "ft",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2026-12-23",
+     "fecha_dato": "2026-12-24",
      "fuente": "ft",
      "moneda": "EUR",
-     "precio": 35.27
+     "precio": 35.29
     },
     {
      "estado": "ok",
@@ -662,7 +666,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "respaldo: ft, yahoo sin dato valido o atrasado; el dato tiene 5 dias de atraso",
+   "motivo": "el dato tiene 5 dias de atraso",
    "precio": 35.29,
    "precios_json_eur": 35.27000045776367,
    "tipo": "fondo"
@@ -900,11 +904,10 @@
   }
  },
  "fecha": "2026-12-31",
- "hasta": "2026-12-31T00:50:02Z",
+ "hasta": "2026-12-31T01:17:43Z",
  "resumen": {
   "dudoso": 9,
-  "ok": 22,
-  "respaldo": 1
+  "ok": 23
  },
  "version": 1
 }
