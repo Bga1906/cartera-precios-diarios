@@ -3,7 +3,7 @@
 Generado automáticamente por `fuentes_vl/comparar_fuentes.py` (GitHub Actions, 09:15 y 22:40 aprox.).
 Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del dato. Retraso = días hábiles que una fuente va por detrás de la más al día para ese mismo fondo o índice.
 
-## Última captura: 2027-01-01 03:14
+## Última captura: 2027-01-01 04:52
 
 | Tipo | Instrumento | Fuente | Precio | Fecha del dato | Desfase (háb.) | Retraso vs mejor | Estado |
 |---|---|---|---|---|---|---|---|
@@ -32,15 +32,15 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 | fondo | pictet-china | Renta 4 | 126.24 | 2026-12-30 | 2 | 0 | OK (gestora) |
 | fondo | cobas-seleccion | Yahoo | 306.332 | 2026-12-30 | 2 | 0 | OK |
 | fondo | cobas-seleccion | FT | 306.33 | 2026-12-30 | 2 | 0 | OK (2 decimales) |
-| fondo | cobas-seleccion | quefondos | 304.72 | 2026-12-28 | 4 | 2 | OK |
+| fondo | cobas-seleccion | quefondos | 306.548 | 2026-12-29 | 3 | 1 | OK |
 | fondo | cobas-seleccion | gestora | 306.332 | 2026-12-30 | 2 | 0 | OK (gestora) |
 | plan | plan-myinvestor-indexado-global | Yahoo | 20.5212 | 2026-12-30 | 2 | 0 | OK |
 | plan | plan-myinvestor-indexado-global | quefondos | 20.2624 | 2026-12-24 | 6 | 4 | OK |
 | plan | plan-myinvestor-indexado-global | gestora | 20.521 | 2026-12-30 | 2 | 0 | OK (gestora) |
 | indice | msci-world-nr-usd | Yahoo | 15162.1 | 2026-12-31 | 1 | 0 | OK |
-| indice | msci-acwi-nr-eur | Yahoo | 528.98 | 2026-12-31 | 1 | 0 | OK |
-| indice | msci-em-nr-eur | Yahoo | 726.92 | 2026-12-31 | 1 | 0 | OK |
-| indice | msci-em-nr-eur-alt | Yahoo | 726.92 | 2026-12-31 | 1 | 0 | OK |
+| indice | msci-acwi-nr-eur | Yahoo | 529.97 | 2026-12-31 | 1 | 0 | OK |
+| indice | msci-em-nr-eur | Yahoo | 727.52 | 2026-12-31 | 1 | 0 | OK |
+| indice | msci-em-nr-eur-alt | Yahoo | 727.54 | 2026-12-31 | 1 | 0 | OK |
 | indice | msci-europe-nr-eur | Yahoo | 461.08 | 2026-12-31 | 1 | 0 | OK |
 | indice | msci-china-nr-eur | Yahoo | 477.85 | 2026-12-31 | 1 | 0 | OK |
 | indice | dj-global-technology | Yahoo | 4653.21 | 2026-12-31 | 1 | 0 | OK |
@@ -51,19 +51,18 @@ Desfase = días hábiles (lunes a viernes) entre la captura y la fecha real del 
 - numantia: quefondos va 2 días hábiles por detrás de la mejor fuente.
 - polar-capital: quefondos va 4 días hábiles por detrás de la mejor fuente.
 - pictet-china: quefondos va 2 días hábiles por detrás de la mejor fuente.
-- cobas-seleccion: quefondos va 2 días hábiles por detrás de la mejor fuente.
 - plan-myinvestor-indexado-global: quefondos va 4 días hábiles por detrás de la mejor fuente.
 
 ## Últimos 14 días, por fuente
 
 | Tipo | Fuente | Capturas | Con dato | Desfase medio (háb.) | Retraso medio vs mejor | Veces la más al día |
 |---|---|---|---|---|---|---|
-| fondo | FT | 560 | 100% | 2.1 | 0.1 | 532 |
-| fondo | Renta 4 | 70 | 100% | 2.1 | 0.3 | 55 |
-| fondo | Yahoo | 560 | 100% | 2.4 | 0.3 | 407 |
-| fondo | gestora | 210 | 100% | 2.3 | 0.2 | 186 |
-| fondo | quefondos | 490 | 100% | 3.3 | 1.2 | 60 |
-| indice | Yahoo | 490 | 100% | 0.5 | 0.0 | 490 |
-| plan | Yahoo | 70 | 100% | 3.1 | 0.4 | 46 |
-| plan | gestora | 28 | 100% | 2.9 | 0.0 | 28 |
-| plan | quefondos | 70 | 100% | 3.6 | 0.9 | 32 |
+| fondo | FT | 568 | 100% | 2.1 | 0.1 | 540 |
+| fondo | Renta 4 | 71 | 100% | 2.1 | 0.3 | 56 |
+| fondo | Yahoo | 568 | 100% | 2.4 | 0.3 | 415 |
+| fondo | gestora | 213 | 100% | 2.3 | 0.2 | 188 |
+| fondo | quefondos | 497 | 100% | 3.3 | 1.2 | 60 |
+| indice | Yahoo | 497 | 100% | 0.5 | 0.0 | 497 |
+| plan | Yahoo | 71 | 100% | 3.1 | 0.4 | 47 |
+| plan | gestora | 29 | 100% | 2.8 | 0.0 | 29 |
+| plan | quefondos | 71 | 100% | 3.6 | 1.0 | 32 |
