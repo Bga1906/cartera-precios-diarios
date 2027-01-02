@@ -1,7 +1,7 @@
 {
  "activos": {
   "bitcoin:btc": {
-   "estado_precio": "dudoso",
+   "estado_precio": "ok",
    "fecha_dato": "2027-01-02",
    "fuente_elegida": "yahoo",
    "lecturas": [
@@ -10,7 +10,7 @@
      "fecha_dato": "2027-01-02",
      "fuente": "google_finance",
      "moneda": "EUR",
-     "precio": 44781.66074
+     "precio": 44411.82372
     },
     {
      "estado": "ok",
@@ -21,7 +21,7 @@
     }
    ],
    "moneda": "EUR",
-   "motivo": "google_finance difiere 0.81 % con la misma fecha",
+   "motivo": "primera fuente al dia",
    "precio": 44421.02,
    "precios_json_eur": 44421.02,
    "tipo": "cripto"
@@ -908,10 +908,10 @@
   }
  },
  "fecha": "2027-01-02",
- "hasta": "2027-01-02T11:41:41Z",
+ "hasta": "2027-01-02T13:58:32Z",
  "resumen": {
-  "dudoso": 8,
-  "ok": 24
+  "dudoso": 7,
+  "ok": 25
  },
  "version": 1
 }
