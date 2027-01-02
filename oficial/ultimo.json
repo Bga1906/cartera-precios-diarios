@@ -1,8 +1,8 @@
 {
  "activos": {
   "bitcoin:btc": {
-   "estado_precio": "dudoso",
-   "fecha_dato": "2027-01-01",
+   "estado_precio": "ok",
+   "fecha_dato": "2027-01-02",
    "fuente_elegida": "yahoo",
    "lecturas": [
     {
@@ -14,16 +14,16 @@
     },
     {
      "estado": "ok",
-     "fecha_dato": "2027-01-01",
+     "fecha_dato": "2027-01-02",
      "fuente": "yahoo",
      "moneda": "EUR",
-     "precio": 46739.54
+     "precio": 44421.02
     }
    ],
    "moneda": "EUR",
-   "motivo": "google_finance difiere 0.58 % con la misma fecha",
-   "precio": 46739.54,
-   "precios_json_eur": 46739.58,
+   "motivo": "primera fuente al dia",
+   "precio": 44421.02,
+   "precios_json_eur": 44421.02,
    "tipo": "cripto"
   },
   "mexem:AMZN": {
@@ -754,12 +754,12 @@
   },
   "oro-fisico:joyeria": {
    "estado_precio": "ok",
-   "fecha_dato": "2027-01-01",
+   "fecha_dato": "2027-01-02",
    "fuente_elegida": "gold-api",
    "lecturas": [
     {
      "estado": "ok",
-     "fecha_dato": "2027-01-01",
+     "fecha_dato": "2027-01-02",
      "fuente": "gold-api",
      "moneda": "USD",
      "precio": 3577.629883
@@ -907,11 +907,11 @@
    "tipo": "etf"
   }
  },
- "fecha": "2027-01-01",
- "hasta": "2027-01-01T19:58:26Z",
+ "fecha": "2027-01-02",
+ "hasta": "2027-01-02T01:01:54Z",
  "resumen": {
-  "dudoso": 8,
-  "ok": 24
+  "dudoso": 7,
+  "ok": 25
  },
  "version": 1
 }
